@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ElevenLabs Review &amp; Practical Guide (2026) | AI Tools Guide</title>
+  <meta name="description" content="Hands-on guide to ElevenLabs AI voice generator: key features, best use cases for YouTube and podcasts, quick workflow steps, and how to check current starter offers." />
+  <meta name="theme-color" content="#f5f7f8" />
+  <link rel="canonical" href="https://sonnyzhu07-afk.github.io/ai-tools-guide/elevenlabs-guide.html" />
+
+  <!-- Open Graph 社交分享卡片 -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="ElevenLabs Review &amp; Practical Workflow Guide | AI Tools Guide" />
+  <meta property="og:description" content="Discover why creators use ElevenLabs for realistic voiceovers, dubbing, and audiobooks—plus a practical quickstart guide." />
+  <meta property="og:url" content="https://sonnyzhu07-afk.github.io/ai-tools-guide/elevenlabs-guide.html" />
+
+  <!-- Article 结构化数据 -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ElevenLabs Review & Practical Workflow Guide for Creators",
+    "description": "A practical overview of ElevenLabs AI voice synthesis, voice cloning, and creator workflows.",
+    "author": {
+      "@type": "Person",
+      "name": "Sonny Zhu"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Tools Guide",
+      "url": "https://sonnyzhu07-afk.github.io/ai-tools-guide/"
+    },
+    "mainEntityOfPage": "https://sonnyzhu07-afk.github.io/ai-tools-guide/elevenlabs-guide.html"
+  }
+  </script>
+
+  <style>
+    /* 默认浅色正文区：严格沿用首页白蓝清爽配色 */
+    :root {
+      --bg: #f5f7f8;
+      --surface: #ffffff;
+      --ink: #172b3a;
+      --body-text: #2c4050;
+      --muted: #637381;
+      --blue: #234e70;
+      --blue-dark: #183656;
+      --green: #247a68;
+      --line: #e4eaee;
+      --soft: #edf4f5;
+      --shadow: 0 10px 28px rgba(22, 48, 66, 0.07);
+
+      /* 黑金焦点卡片配色 */
+      --hero-bg: linear-gradient(145deg, #131b29, #0b0f17);
+      --hero-border: rgba(212, 175, 55, 0.38);
+      --gold: #e6c27a;
+      --gold-strong: #d4af37;
+    }
+
+    /* 一键切换全深色模式 */
+    html[data-theme="dark"] {
+      --bg: #0b0d12;
+      --surface: #131722;
+      --ink: #eef2f8;
+      --body-text: #d5dbe7;
+      --muted: #9aa4b8;
+      --blue: #e6c27a;
+      --blue-dark: #f2d493;
+      --green: #6fd3b8;
+      --line: #23293a;
+      --soft: #192030;
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--body-text);
+      line-height: 1.75;
+      padding: 20px 16px 64px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .container { max-width: 840px; margin: 0 auto; }
+
+    /* 顶部导航与切换栏 */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .back-link {
+      color: var(--blue);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .controls { display: flex; gap: 8px; }
+    .ctrl-btn {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(22, 48, 66, 0.05);
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+    .ctrl-btn:hover { border-color: var(--blue); transform: translateY(-1px); }
+
+    /* 首屏黑金焦点区 */
+    .hero {
+      background: var(--hero-bg);
+      border: 1px solid var(--hero-border);
+      border-radius: 16px;
+      padding: 34px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 14px 32px rgba(11, 15, 23, 0.16);
+      color: #e8ecf4;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.16);
+      color: var(--gold);
+      border: 1px solid rgba(212, 175, 55, 0.42);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: 1.95rem;
+      line-height: 1.28;
+      margin-bottom: 14px;
+      color: #ffffff;
+    }
+    .subtitle {
+      color: #b7c2d6;
+      font-size: 1.02rem;
+      margin-bottom: 22px;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--gold), var(--gold-strong));
+      color: #0b0d12;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 9px;
+      transition: opacity 0.2s ease, transform 0.15s ease;
+    }
+    .cta-btn:hover { opacity: 0.92; transform: translateY(-1px); }
+    .disclosure {
+      font-size: 12px;
+      color: #8f9bb0;
+      margin-top: 14px;
+    }
+
+    /* 正文清爽卡片区 */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 26px 28px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+    .card h2 {
+      font-size: 1.28rem;
+      color: var(--blue);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+    }
+    .card h3 {
+      font-size: 1.02rem;
+      color: var(--ink);
+      margin: 16px 0 8px;
+    }
+    .card p { margin-bottom: 12px; }
+    .card ul, .card ol { margin: 0 0 12px 22px; }
+    .card li { margin-bottom: 8px; }
+    .card strong { color: var(--ink); }
+
+    .table-wrap { overflow-x: auto; margin-top: 12px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 520px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.94rem;
+    }
+    th {
+      background: var(--soft);
+      color: var(--blue-dark);
+      font-weight: 700;
+    }
+    tr:last-child td { border-bottom: none; }
+
+    .pros-title { color: var(--green) !important; }
+
+    /* 底部黑金行动号召区 */
+    .cta-box {
+      background: var(--hero-bg);
+      border: 1px solid var(--hero-border);
+      border-radius: 16px;
+      padding: 30px 24px;
+      margin-top: 24px;
+      text-align: center;
+      color: #e8ecf4;
+      box-shadow: 0 14px 32px rgba(11, 15, 23, 0.14);
+    }
+    .cta-box h2 {
+      color: var(--gold);
+      font-size: 1.32rem;
+      margin-bottom: 10px;
+    }
+    .cta-box p {
+      color: #b7c2d6;
+      margin-bottom: 20px;
+      font-size: 0.98rem;
+    }
+
+    footer {
+      margin-top: 38px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+    footer a { color: var(--blue); text-decoration: none; font-weight: 600; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .hero, .card { padding: 22px 18px; }
+      .hero h1 { font-size: 1.55rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="topbar">
+      <a class="back-link" href="./" data-i18n="backLink">&larr; Back to AI Tools Guide Directory</a>
+      <div class="controls">
+        <button type="button" class="ctrl-btn" id="langToggle">切换中文</button>
+        <button type="button" class="ctrl-btn" id="themeToggle">🌙 Dark</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <span class="badge" data-i18n="badge">Top AI Voice &amp; Audio Tool</span>
+      <h1 data-i18n="heroTitle">ElevenLabs Review &amp; Practical Guide for Creators</h1>
+      <p class="subtitle" data-i18n="heroSubtitle">
+        Need lifelike voiceovers for YouTube videos, podcasts, or multilingual demos? Here is how ElevenLabs works, where it stands out, and how to get started quickly.
+      </p>
+      <!-- 替换位置 1 -->
+      <a class="cta-btn" href="https://try.elevenlabs.io/abxe2czjlsg2" target="_blank" rel="noopener noreferrer sponsored">
+        <span data-i18n="heroCta">Try ElevenLabs &amp; Check Current Offer &rarr;</span>
+      </a>
+      <p class="disclosure" data-i18n="disclosure">
+        Affiliate disclosure: Links on this page may earn us a commission at no extra cost to you. Always check the official site for current pricing and offer eligibility.
+      </p>
+    </section>
+
+    <article class="card">
+      <h2 data-i18n="s1Title">Why Creators Choose ElevenLabs</h2>
+      <p data-i18n="s1Intro">
+        Many text-to-speech tools still sound flat on longer scripts. ElevenLabs stands out because its models capture natural pacing, breathing pauses, and emotional emphasis—bringing generated narration much closer to studio voice talent.
+      </p>
+      <ul>
+        <li><strong data-i18n="s1b1Title">Natural Text-to-Speech:</strong> <span data-i18n="s1b1Text">Strong intonation control for storytelling, tutorials, and marketing voiceovers.</span></li>
+        <li><strong data-i18n="s1b2Title">Voice Cloning:</strong> <span data-i18n="s1b2Text">Build a consistent personal or brand voice from clean audio samples (availability depends on plan tier).</span></li>
+        <li><strong data-i18n="s1b3Title">Multilingual Dubbing:</strong> <span data-i18n="s1b3Text">Translate and dub existing videos into dozens of languages while preserving speaker tone.</span></li>
+        <li><strong data-i18n="s1b4Title">Sound Effects &amp; API:</strong> <span data-i18n="s1b4Text">Handy for indie builders integrating voice directly into apps or automated workflows.</span></li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h2 data-i18n="s2Title">Quick Plan &amp; Fit Overview</h2>
+      <p data-i18n="s2Intro">
+        Monthly credit limits and introductory offers change periodically, so verify exact quotas on the official pricing page before upgrading.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="thTier">Typical Tier</th>
+              <th data-i18n="thFit">Best Suited For</th>
+              <th data-i18n="thNote">Key Consideration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong data-i18n="t1Name">Free Tier</strong></td>
+              <td data-i18n="t1Fit">Testing voice quality and short hobby clips</td>
+              <td data-i18n="t1Note">Generally non-commercial use with limited monthly credits</td>
+            </tr>
+            <tr>
+              <td><strong data-i18n="t2Name">Starter Plan</strong></td>
+              <td data-i18n="t2Fit">Solo creators, short-form videos &amp; newsletters</td>
+              <td data-i18n="t2Note">Typically unlocks commercial rights and instant voice cloning; often features introductory first-month offers</td>
+            </tr>
+            <tr>
+              <td><strong data-i18n="t3Name">Creator &amp; Pro</strong></td>
+              <td data-i18n="t3Fit">Active YouTube channels, studios &amp; audiobooks</td>
+              <td data-i18n="t3Note">Higher monthly character allowances and higher-bitrate audio exports</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="card">
+      <h2 data-i18n="s3Title">3-Step Quickstart Workflow</h2>
+      <ol>
+        <li><strong data-i18n="s3b1Title">Audition a voice:</strong> <span data-i18n="s3b1Text">Open Speech Synthesis and test 2–3 voices from the Voice Library that match your channel's pace.</span></li>
+        <li><strong data-i18n="s3b2Title">Tune stability &amp; pauses:</strong> <span data-i18n="s3b2Text">Keep stability moderate for lifelike delivery, and split long text into short paragraphs for cleaner breathing pauses.</span></li>
+        <li><strong data-i18n="s3b3Title">Export &amp; save preset:</strong> <span data-i18n="s3b3Text">Download the track into CapCut, Premiere, or DaVinci Resolve, and save your voice settings for consistent future episodes.</span></li>
+      </ol>
+    </article>
+
+    <article class="card">
+      <h2 data-i18n="s4Title">Pros &amp; Limitations</h2>
+      <h3 class="pros-title" data-i18n="prosHead">What Works Well</h3>
+      <ul>
+        <li data-i18n="pro1">Consistently realistic voice quality across English and major global languages.</li>
+        <li data-i18n="pro2">Clean web interface that takes only minutes to learn.</li>
+        <li data-i18n="pro3">Flexible enough for both solo creators and API-driven automation workflows.</li>
+      </ul>
+      <h3 data-i18n="consHead">What to Keep in Mind</h3>
+      <ul>
+        <li data-i18n="con1">Regenerating multiple takes on long scripts consumes credits quickly—proofread scripts first.</li>
+        <li data-i18n="con2">Niche acronyms or brand names occasionally need phonetic spelling tweaks.</li>
+      </ul>
+    </article>
+
+    <section class="cta-box">
+      <h2 data-i18n="ctaBoxTitle">Ready to Test ElevenLabs on Your Next Script?</h2>
+      <p data-i18n="ctaBoxText">Start with the free tier or check whether the Starter plan introductory offer is currently active for new accounts.</p>
+      <!-- 替换位置 2 -->
+      <a class="cta-btn" href="https://try.elevenlabs.io/abxe2czjlsg2" target="_blank" rel="noopener noreferrer sponsored">
+        <span data-i18n="ctaBoxBtn">Visit Official ElevenLabs Site &rarr;</span>
+      </a>
+    </section>
+
+    <footer>
+      <p>
+        <span data-i18n="footerPub">Published by</span>
+        <a href="./" data-i18n="footerSite">AI Tools Guide</a> &middot;
+        <!-- 替换位置 3 -->
+        <a href="https://try.elevenlabs.io/abxe2czjlsg2" target="_blank" rel="noopener noreferrer sponsored" data-i18n="footerAff">ElevenLabs Official Link</a> &middot;
+        <span data-i18n="footerContact">Contact:</span>
+        <a href="mailto:sonnyzhu07@gmail.com">sonnyzhu07@gmail.com</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    const copy = {
+      en: {
+        pageTitle: "ElevenLabs Review & Practical Guide (2026) | AI Tools Guide",
+        backLink: "← Back to AI Tools Guide Directory",
+        langBtn: "切换中文",
+        badge: "Top AI Voice & Audio Tool",
+        heroTitle: "ElevenLabs Review & Practical Guide for Creators",
+        heroSubtitle: "Need lifelike voiceovers for YouTube videos, podcasts, or multilingual demos? Here is how ElevenLabs works, where it stands out, and how to get started quickly.",
+        heroCta: "Try ElevenLabs & Check Current Offer →",
+        disclosure: "Affiliate disclosure: Links on this page may earn us a commission at no extra cost to you. Always check the official site for current pricing and offer eligibility.",
+        s1Title: "Why Creators Choose ElevenLabs",
+        s1Intro: "Many text-to-speech tools still sound flat on longer scripts. ElevenLabs stands out because its models capture natural pacing, breathing pauses, and emotional emphasis—bringing generated narration much closer to studio voice talent.",
+        s1b1Title: "Natural Text-to-Speech:",
+        s1b1Text: "Strong intonation control for storytelling, tutorials, and marketing voiceovers.",
+        s1b2Title: "Voice Cloning:",
+        s1b2Text: "Build a consistent personal or brand voice from clean audio samples (availability depends on plan tier).",
+        s1b3Title: "Multilingual Dubbing:",
+        s1b3Text: "Translate and dub existing videos into dozens of languages while preserving speaker tone.",
+        s1b4Title: "Sound Effects & API:",
+        s1b4Text: "Handy for indie builders integrating voice directly into apps or automated workflows.",
+        s2Title: "Quick Plan & Fit Overview",
+        s2Intro: "Monthly credit limits and introductory offers change periodically, so verify exact quotas on the official pricing page before upgrading.",
+        thTier: "Typical Tier",
+        thFit: "Best Suited For",
+        thNote: "Key Consideration",
+        t1Name: "Free Tier",
+        t1Fit: "Testing voice quality and short hobby clips",
+        t1Note: "Generally non-commercial use with limited monthly credits",
+        t2Name: "Starter Plan",
+        t2Fit: "Solo creators, short-form videos & newsletters",
+        t2Note: "Typically unlocks commercial rights and instant voice cloning; often features introductory first-month offers",
+        t3Name: "Creator & Pro",
+        t3Fit: "Active YouTube channels, studios & audiobooks",
+        t3Note: "Higher monthly character allowances and higher-bitrate audio exports",
+        s3Title: "3-Step Quickstart Workflow",
+        s3b1Title: "Audition a voice:",
+        s3b1Text: "Open Speech Synthesis and test 2–3 voices from the Voice Library that match your channel's pace.",
+        s3b2Title: "Tune stability & pauses:",
+        s3b2Text: "Keep stability moderate for lifelike delivery, and split long text into short paragraphs for cleaner breathing pauses.",
+        s3b3Title: "Export & save preset:",
+        s3b3Text: "Download the track into CapCut, Premiere, or DaVinci Resolve, and save your voice settings for consistent future episodes.",
+        s4Title: "Pros & Limitations",
+        prosHead: "What Works Well",
+        pro1: "Consistently realistic voice quality across English and major global languages.",
+        pro2: "Clean web interface that takes only minutes to learn.",
+        pro3: "Flexible enough for both solo creators and API-driven automation workflows.",
+        consHead: "What to Keep in Mind",
+        con1: "Regenerating multiple takes on long scripts consumes credits quickly—proofread scripts first.",
+        con2: "Niche acronyms or brand names occasionally need phonetic spelling tweaks.",
+        ctaBoxTitle: "Ready to Test ElevenLabs on Your Next Script?",
+        ctaBoxText: "Start with the free tier or check whether the Starter plan introductory offer is currently active for new accounts.",
+        ctaBoxBtn: "Visit Official ElevenLabs Site →",
+        footerPub: "Published by",
+        footerSite: "AI Tools Guide",
+        footerAff: "ElevenLabs Official Link",
+        footerContact: "Contact:"
+      },
+      zh: {
+        pageTitle: "ElevenLabs 实用测评与上手指南（2026）｜全球 AI 与一人公司实用工具箱",
+        backLink: "← 返回 AI 工具箱首页",
+        langBtn: "English",
+        badge: "口碑 AI 配音与声音克隆工具",
+        heroTitle: "ElevenLabs 深度测评与创作者上手指南",
+        heroSubtitle: "想给 YouTube、短视频、播客或出海产品演示配出接近真人的旁白？这份指南帮你快速看懂 ElevenLabs 的核心亮点、套餐差异与高效出片流程。",
+        heroCta: "前往 ElevenLabs 官网查看当前优惠 →",
+        disclosure: "推广说明：本页部分链接为联盟推广链接，通过链接注册或订阅可能为我们带来少量佣金，不会增加你的任何费用；具体价格与新客优惠请以官网实时展示为准。",
+        s1Title: "为什么出海创作者常选 ElevenLabs",
+        s1Intro: "市面上不少文本转语音工具一遇到长脚本就容易显出“机器味”。ElevenLabs 的优势在于对语速节奏、自然停顿和情绪起伏的还原度很高，成片听感更接近专业配音员。",
+        s1b1Title: "高拟真文本转语音：",
+        s1b1Text: "适合故事解说、软件教程、知识口播与品牌宣传片，语调自然不生硬。",
+        s1b2Title: "声音克隆（Voice Cloning）：",
+        s1b2Text: "上传干净的录音样本即可复刻固定人声，保持频道声线统一（具体权限取决于所选套餐）。",
+        s1b3Title: "多语种视频配音（Dubbing）：",
+        s1b3Text: "可将现有视频翻译并配成多种语言，同时尽量保留原说话人的音色与情绪。",
+        s1b4Title: "AI 音效与 API 接口：",
+        s1b4Text: "适合独立开发者或一人公司直接接入自动化工作流或自建应用。",
+        s2Title: "套餐档位与适用人群速览",
+        s2Intro: "各档位的月度字符额度与首月折扣会随官方活动调整，付费前请以官网定价页的最新说明为准。",
+        thTier: "常见套餐",
+        thFit: "适用场景",
+        thNote: "选型注意要点",
+        t1Name: "Free 免费版",
+        t1Fit: "试听音色效果、测试极短片段",
+        t1Note: "通常仅限非商用测试，每月额度较少",
+        t2Name: "Starter 入门版",
+        t2Fit: "个人创作者、短视频解说与一人公司",
+        t2Note: "通常解锁商用授权与即时声音克隆，新账号经常有首月体验优惠活动",
+        t3Name: "Creator / Pro 进阶版",
+        t3Fit: "高频更新频道、有声书与小型工作室",
+        t3Note: "提供更高月度字符额度及更高码率的音频导出选项",
+        s3Title: "3 步快速出片工作流",
+        s3b1Title: "试听并锁定音色：",
+        s3b1Text: "进入 Speech Synthesis 面板，在 Voice Library 里试听 2–3 个契合你内容节奏的声线。",
+        s3b2Title: "微调稳定度与分段：",
+        s3b2Text: "稳定度（Stability）保持适中听感更自然；长稿件拆成短段落生成，呼吸停顿会更舒服。",
+        s3b3Title: "导出剪辑并存预设：",
+        s3b3Text: "下载音频导入剪映、Premiere 或达芬奇，顺手保存常用参数，以后每期视频音色都能保持一致。",
+        s4Title: "实测优缺点与避坑提示",
+        prosHead: "突出优势",
+        pro1: "英文及多语种拟真度在同类工具中表现突出，情感表达细腻。",
+        pro2: "网页端界面清晰，新手通常几分钟就能直接上手生成。",
+        pro3: "兼顾普通创作者网页操作与开发者 API 自动化调用。",
+        consHead: "使用避坑提醒",
+        con1: "长稿件反复重新生成会较快消耗字符额度，建议先定稿校对错别字再批量配音。",
+        con2: "遇到生僻专有名词、英文缩写或品牌名时，偶尔需要微调拼写或加标点来纠正读音。",
+        ctaBoxTitle: "准备用下一条脚本实测 ElevenLabs 吗？",
+        ctaBoxText: "可以先用免费额度试听效果，或查看当前新账号是否可享 Starter 入门版首月优惠。",
+        ctaBoxBtn: "访问 ElevenLabs 官网 →",
+        footerPub: "出品：",
+        footerSite: "全球 AI 与一人公司实用工具箱",
+        footerAff: "ElevenLabs 官方入口",
+        footerContact: "合作与投稿："
+      }
+    };
+
+    const htmlEl = document.documentElement;
+    const langBtn = document.getElementById("langToggle");
+    const themeBtn = document.getElementById("themeToggle");
+
+    function updateThemeBtnLabel() {
+      const isDark = htmlEl.getAttribute("data-theme") === "dark";
+      const isZh = htmlEl.getAttribute("data-lang") === "zh";
+      if (isZh) {
+        themeBtn.textContent = isDark ? "☀️ 浅色" : "🌙 深色";
+      } else {
+        themeBtn.textContent = isDark ? "☀️ Light" : "🌙 Dark";
+      }
+    }
+
+    function applyLang(lang) {
+      const target = lang === "zh" ? "zh" : "en";
+      const dict = copy[target];
+      htmlEl.setAttribute("data-lang", target);
+      htmlEl.setAttribute("lang", target === "zh" ? "zh-CN" : "en");
+      document.title = dict.pageTitle;
+      langBtn.textContent = dict.langBtn;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      updateThemeBtnLabel();
+    }
+
+    function applyTheme(theme) {
+      const target = theme === "dark" ? "dark" : "light";
+      htmlEl.setAttribute("data-theme", target);
+      updateThemeBtnLabel();
+    }
+
+    // 支持首页通过 ?lang=zh 无缝跳转打开中文版，默认英文便于海外联盟审核
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    applyLang(urlLang === "zh" ? "zh" : "en");
+
+    langBtn.addEventListener("click", () => {
+      const next = htmlEl.getAttribute("data-lang") === "zh" ? "en" : "zh";
+      applyLang(next);
+    });
+
+    themeBtn.addEventListener("click", () => {
+      const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(next);
+    });
+  </script>
+</body>
+</html>
