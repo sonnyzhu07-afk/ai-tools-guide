@@ -1,907 +1,1408 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en" data-theme="light" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="精选高口碑 AI 创作、独立建站与效率变现工具，覆盖 18 个实用领域与避坑指南，助力个人创作者与一人公司高效起步。">
-  <meta name="theme-color" content="#f5f7f8">
+  <meta name="description" content="Curated high-ROI AI creation, independent site-building, and monetization tools across 18 practical digital domains with real-world setup notes for solo founders.">
+  <meta name="theme-color" content="#f7f8fa">
   <meta name="robots" content="index, follow">
-  <meta name='impact-site-verification' value='686b647d-5d5e-4f3e-a83d-2ba9e1a2dceb'>
+  <meta name="impact-site-verification" value="686b647d-5d5e-4f3e-a83d-2ba9e1a2dceb">
   <link rel="canonical" href="https://sonnyzhu07-afk.github.io/ai-tools-guide/">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="zh_CN">
-  <meta property="og:site_name" content="全球 AI 与一人公司实用工具箱">
-  <meta property="og:title" content="全球 AI 与一人公司实用工具箱｜导航与避坑指南">
-  <meta property="og:description" content="精选高口碑 AI 创作、独立建站与效率变现工具，覆盖 18 个实用领域与避坑指南，助力个人创作者与一人公司高效起步。">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Global AI & Solo Founder Toolbox">
+  <meta property="og:title" content="Global AI & Solo Founder Toolbox | Curated Directory & Field Notes">
+  <meta property="og:description" content="Curated high-ROI AI creation, independent site-building, and monetization tools across 18 practical digital domains for creators and solo founders.">
   <meta property="og:url" content="https://sonnyzhu07-afk.github.io/ai-tools-guide/">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "name": "全球 AI 与一人公司实用工具箱",
+      "name": "Global AI & Solo Founder Toolbox",
+      "alternateName": "全球 AI 与一人公司实用工具箱",
       "url": "https://sonnyzhu07-afk.github.io/ai-tools-guide/",
-      "inLanguage": "zh-CN",
-      "description": "精选高口碑 AI 创作、独立建站与效率变现工具，覆盖 18 个实用领域与避坑指南，助力个人创作者与一人公司高效起步。"
+      "inLanguage": ["en", "zh-CN"],
+      "description": "Curated high-ROI AI creation, independent site-building, and monetization tools across 18 practical digital domains for creators and solo founders."
     }
   </script>
-  <title>全球 AI 与一人公司实用工具箱｜导航与避坑指南</title>
+  <title>Global AI & Solo Founder Toolbox | Curated Directory & Field Notes</title>
   <style>
     :root {
-      --bg: #f5f7f8;
+      --bg: #f7f8fa;
+      --bg-glass: rgba(247, 248, 250, 0.85);
       --surface: #ffffff;
-      --ink: #172b3a;
-      --muted: #637381;
-      --blue: #234e70;
-      --blue-dark: #183b56;
-      --green: #247a68;
-      --line: #e4eaee;
-      --soft: #edf4f5;
-      --shadow: 0 10px 28px rgba(22, 48, 66, .07);
-      --radius: 16px;
-      --max: 1120px;
+      --row-hover: rgba(79, 70, 229, 0.045);
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --line: rgba(15, 23, 42, 0.08);
+      --line-strong: rgba(15, 23, 42, 0.16);
+      --primary: #0f172a;
+      --primary-ink: #ffffff;
+      --accent: #4f46e5;
+      --accent-soft: rgba(79, 70, 229, 0.09);
+      --emerald: #059669;
+      --emerald-soft: rgba(5, 150, 105, 0.10);
+      --glow-1: rgba(79, 70, 229, 0.13);
+      --glow-2: rgba(5, 150, 105, 0.11);
+      --shadow-float: 0 20px 45px -18px rgba(15, 23, 42, 0.14);
+      --max: 1140px;
+    }
+    [data-theme="dark"] {
+      --bg: #0b0f19;
+      --bg-glass: rgba(11, 15, 25, 0.84);
+      --surface: #111827;
+      --row-hover: rgba(129, 140, 248, 0.08);
+      --ink: #f8fafc;
+      --muted: #cbd5e1;
+      --subtle: #94a3b8;
+      --line: rgba(248, 250, 252, 0.09);
+      --line-strong: rgba(248, 250, 252, 0.18);
+      --primary: #f8fafc;
+      --primary-ink: #0f172a;
+      --accent: #818cf8;
+      --accent-soft: rgba(129, 140, 248, 0.15);
+      --emerald: #34d399;
+      --emerald-soft: rgba(52, 211, 153, 0.14);
+      --glow-1: rgba(99, 102, 241, 0.22);
+      --glow-2: rgba(16, 185, 129, 0.16);
+      --shadow-float: 0 24px 50px -18px rgba(0, 0, 0, 0.6);
     }
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
     body {
       margin: 0;
       background: var(--bg);
       color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-      line-height: 1.65;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.6;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
     }
     a { color: inherit; text-decoration: none; }
     button, input { font: inherit; }
     .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+
+    /* 顶部磨砂导航栏 */
     .site-header {
-      position: sticky; top: 0; z-index: 20;
-      background: rgba(255,255,255,.92);
-      border-bottom: 1px solid rgba(222,231,235,.9);
+      position: sticky; top: 0; z-index: 30;
+      background: var(--bg-glass);
+      border-bottom: 1px solid var(--line);
       backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
     }
     .nav {
-      min-height: 72px; display: flex; align-items: center;
-      justify-content: space-between; gap: 20px;
+      min-height: 64px; display: flex; align-items: center;
+      justify-content: space-between; gap: 14px;
     }
-    .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 800; letter-spacing: -.03em; flex-shrink: 0; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-weight: 800; letter-spacing: -0.02em; flex-shrink: 0;
+    }
     .brand-mark {
-      display: grid; place-items: center; width: 36px; height: 36px;
-      color: white; background: linear-gradient(145deg, var(--blue), var(--green));
-      border-radius: 11px; font-size: 17px;
+      display: grid; place-items: center; width: 32px; height: 32px;
+      color: var(--primary-ink); background: var(--primary);
+      border-radius: 9px; font-size: 13px; font-weight: 900;
     }
-    .brand-name { font-size: 16px; }
-    .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; color: #506371; font-size: 13px; font-weight: 600; }
-    .nav-links a { transition: color .2s; }
-    .nav-links a:hover { color: var(--green); }
-    .menu-toggle {
-      display: none; border: 1px solid var(--line); background: white;
-      border-radius: 10px; padding: 8px 11px; color: var(--ink); cursor: pointer;
+    .brand-name { font-size: 15px; }
+    .nav-links {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 15px;
+      color: var(--muted); font-size: 13px; font-weight: 600;
     }
-    .hero { padding: 72px 0 50px; }
-    .hero-inner {
-      position: relative; overflow: hidden; padding: clamp(32px, 6vw, 62px);
-      border-radius: 25px; color: white;
-      background: linear-gradient(115deg, #183b56 0%, #24566b 58%, #267666 100%);
-      box-shadow: 0 18px 42px rgba(24,59,86,.16);
+    .nav-links a { transition: color 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .pill-btn {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 6px 12px; border-radius: 999px;
+      border: 1px solid var(--line-strong); background: var(--surface);
+      color: var(--ink); font-size: 12px; font-weight: 700; cursor: pointer;
+      transition: transform 0.18s, border-color 0.18s;
     }
-    .hero-inner::before, .hero-inner::after {
-      content: ""; position: absolute; border: 1px solid rgba(255,255,255,.13);
-      border-radius: 50%; pointer-events: none;
+    .pill-btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .menu-toggle { display: none; }
+
+    /* 无边框通透动态首屏 (Frameless Dynamic Hero) */
+    .hero {
+      position: relative;
+      padding: 56px 0 48px;
+      border-bottom: 1px solid var(--line);
+      background:
+        radial-gradient(circle at 12% 18%, var(--glow-1), transparent 46%),
+        radial-gradient(circle at 88% 28%, var(--glow-2), transparent 46%);
     }
-    .hero-inner::before { width: 390px; height: 390px; right: -100px; top: -220px; }
-    .hero-inner::after { width: 260px; height: 260px; right: 50px; bottom: -205px; }
+    #hero-canvas {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; z-index: 0;
+    }
+    .hero-grid {
+      position: relative; z-index: 1;
+      display: grid; grid-template-columns: 1.18fr 0.82fr;
+      gap: 36px; align-items: center;
+    }
     .eyebrow {
-      display: inline-flex; align-items: center; gap: 8px; margin-bottom: 18px;
-      color: #c8e8df; font-size: 12px; font-weight: 800; letter-spacing: .13em;
-      text-transform: uppercase;
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 5px 12px; border-radius: 999px;
+      background: var(--surface); border: 1px solid var(--line);
+      color: var(--accent); font-size: 11px; font-weight: 800;
+      letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 18px;
     }
-    .eyebrow::before { content: ""; width: 7px; height: 7px; background: #8dd4bd; border-radius: 50%; }
-    h1 { max-width: 780px; margin: 0; font-size: clamp(32px, 5vw, 52px); line-height: 1.2; letter-spacing: -.045em; }
-    .hero p { max-width: 680px; margin: 20px 0 28px; color: #d8e5eb; font-size: 16px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .pulse-dot {
+      width: 7px; height: 7px; border-radius: 50%; background: var(--emerald);
+      box-shadow: 0 0 0 4px var(--emerald-soft);
+      animation: pulse 2.2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(1.25); }
+    }
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(28px, 3.6vw, 44px);
+      line-height: 1.16; letter-spacing: -0.03em; font-weight: 850;
+    }
+    .gradient-text {
+      background: linear-gradient(120deg, var(--accent), var(--emerald));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-lead {
+      margin: 0 0 24px; color: var(--muted); font-size: 15px; max-width: 590px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 11px; }
     .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      min-height: 43px; padding: 10px 17px; border: 0; border-radius: 10px;
-      background: var(--green); color: white; font-size: 14px; font-weight: 750;
-      cursor: pointer; transition: transform .2s, background .2s, box-shadow .2s;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      min-height: 41px; padding: 9px 17px; border-radius: 10px;
+      background: var(--primary); color: var(--primary-ink);
+      font-size: 13.5px; font-weight: 700; border: 1px solid transparent;
+      cursor: pointer; transition: transform 0.18s, opacity 0.18s;
     }
-    .btn:hover { transform: translateY(-2px); background: #1d695a; box-shadow: 0 7px 18px rgba(26,105,90,.18); }
-    .btn-light { color: var(--blue-dark); background: white; }
-    .btn-light:hover { color: white; background: var(--green); }
-    .btn-ghost { color: white; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); }
-    .btn-ghost:hover { color: white; background: rgba(255,255,255,.22); }
-    .section { padding: 30px 0 42px; }
-    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 20px; }
-    .section-kicker { margin: 0 0 5px; color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .12em; }
-    h2 { margin: 0; font-size: clamp(24px, 3vw, 31px); letter-spacing: -.035em; line-height: 1.25; }
-    .section-desc { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
-    .toolbar { display: flex; flex-wrap: wrap; gap: 9px; margin: 0 0 26px; }
-    .search-wrap { position: relative; flex: 1 1 220px; max-width: 310px; }
-    .search-wrap span { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); color: #81909a; }
+    .btn:hover { transform: translateY(-1px); opacity: 0.92; }
+    .btn-emerald { background: var(--emerald); color: #ffffff; }
+    .btn-outline {
+      background: var(--surface); color: var(--ink); border-color: var(--line-strong);
+    }
+
+    /* 右侧精选工作流动态轮播窗 */
+    .showcase {
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--line-strong);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow-float);
+    }
+    .showcase-top {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 11px; font-weight: 800; letter-spacing: 0.08em;
+      color: var(--subtle); margin-bottom: 14px;
+    }
+    .showcase-dots { display: flex; gap: 6px; }
+    .showcase-dots button {
+      width: 20px; height: 5px; border-radius: 99px; border: 0;
+      background: var(--line-strong); cursor: pointer; transition: all 0.25s;
+    }
+    .showcase-dots button.active { width: 32px; background: var(--accent); }
+    .slide-item { display: none; animation: slideIn 0.35s ease; }
+    .slide-item.active { display: block; }
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .slide-head {
+      display: flex; align-items: center; gap: 12px; margin-bottom: 10px;
+    }
+    .slide-logo {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: var(--surface); border: 1px solid var(--line);
+      padding: 5px; object-fit: contain;
+    }
+    .slide-badge {
+      display: inline-block; font-size: 11px; font-weight: 700;
+      color: var(--accent); background: var(--accent-soft);
+      padding: 2px 8px; border-radius: 6px; margin-bottom: 3px;
+    }
+    .slide-title { font-size: 18px; font-weight: 800; line-height: 1.2; }
+    .slide-desc {
+      margin: 0 0 15px; font-size: 13.5px; color: var(--muted); min-height: 44px;
+    }
+    .slide-foot {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 12px; border-top: 1px solid var(--line); font-size: 12px;
+    }
+    .slide-meta { color: var(--subtle); }
+    .slide-cta { color: var(--emerald); font-weight: 750; }
+    .slide-cta:hover { text-decoration: underline; }
+
+    /* 工具目录与搜索筛选 */
+    .section { padding: 40px 0 48px; }
+    .section-kicker {
+      margin: 0 0 4px; color: var(--emerald);
+      font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em;
+    }
+    h2 {
+      margin: 0; font-size: clamp(22px, 2.8vw, 29px);
+      letter-spacing: -0.025em; line-height: 1.25;
+    }
+    .section-desc { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 8px;
+      margin: 22px 0 32px; align-items: center;
+    }
+    .search-wrap { position: relative; flex: 1 1 240px; max-width: 320px; }
+    .search-wrap span {
+      position: absolute; left: 13px; top: 50%; transform: translateY(-50%);
+      color: var(--subtle); font-size: 14px;
+    }
     .search {
-      width: 100%; min-height: 40px; padding: 8px 13px 8px 38px;
-      border: 1px solid var(--line); border-radius: 11px; outline: none; background: white;
-      color: var(--ink); font-size: 13px; transition: border .2s, box-shadow .2s;
+      width: 100%; min-height: 39px; padding: 8px 13px 8px 36px;
+      border: 1px solid var(--line-strong); border-radius: 10px;
+      background: var(--surface); color: var(--ink); font-size: 13px; outline: none;
     }
-    .search:focus { border-color: #80b5a8; box-shadow: 0 0 0 3px rgba(36,122,104,.1); }
+    .search:focus { border-color: var(--accent); }
     .filter-btn {
-      padding: 8px 13px; min-height: 40px; border: 1px solid var(--line);
-      border-radius: 11px; background: white; color: #536674;
-      font-size: 12px; font-weight: 700; cursor: pointer; transition: .2s;
+      padding: 7px 12px; min-height: 38px; border: 1px solid var(--line);
+      border-radius: 999px; background: var(--surface); color: var(--muted);
+      font-size: 12px; font-weight: 700; cursor: pointer; transition: 0.18s;
     }
-    .filter-btn:hover, .filter-btn.active { border-color: var(--blue); background: var(--blue); color: white; }
-    .category { margin: 28px 0 36px; scroll-margin-top: 94px; }
-    .category-head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
-    .category-icon {
-      display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 42px;
-      border-radius: 13px; background: #e6f0ef; color: var(--green); font-size: 19px;
+    .filter-btn:hover, .filter-btn.active {
+      border-color: var(--primary); background: var(--primary); color: var(--primary-ink);
     }
-    .category-head h3 { margin: 0; font-size: 19px; letter-spacing: -.02em; }
-    .category-head p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
-    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-    .tool-card, .article-card {
-      display: flex; flex-direction: column; min-width: 0; padding: 22px;
-      border: 1px solid #e8edef; border-radius: var(--radius); background: var(--surface);
-      box-shadow: var(--shadow); transition: transform .22s, box-shadow .22s, border-color .22s;
+
+    /* 分类区与无方块通透目录行 (Borderless Directory Rows) */
+    .category { margin: 34px 0 42px; scroll-margin-top: 86px; }
+    .category-head {
+      display: flex; align-items: baseline; justify-content: space-between;
+      flex-wrap: wrap; gap: 8px;
+      padding-bottom: 12px; border-bottom: 1px solid var(--line-strong);
+      margin-bottom: 4px;
     }
-    .tool-card:hover, .article-card:hover { transform: translateY(-4px); border-color: #cbdedb; box-shadow: 0 16px 32px rgba(22,48,66,.1); }
-    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 13px; }
-    .tool-symbol {
-      display: grid; place-items: center; width: 39px; height: 39px; border-radius: 12px;
-      background: #eef3f7; color: var(--blue); font-weight: 850; font-size: 15px;
+    .category-head h3 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
+    .category-head p { margin: 0; color: var(--subtle); font-size: 13px; }
+
+    .directory-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 32px;
     }
-    .card-type { color: #7a8a94; font-size: 11px; font-weight: 750; letter-spacing: .06em; }
-    .tool-card h4, .article-card h3 { margin: 0 0 8px; font-size: 17px; letter-spacing: -.02em; }
-    .tool-card p, .article-card p { margin: 0 0 18px; color: var(--muted); font-size: 13px; line-height: 1.75; }
-    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; margin-bottom: 17px; }
-    .tag { padding: 4px 9px; border-radius: 20px; background: #f0f5f5; color: #52736e; font-size: 11px; font-weight: 700; }
-    .tool-card .btn { align-self: flex-start; min-height: 38px; padding: 8px 13px; font-size: 12px; }
-    .empty-state { display: none; padding: 30px; border: 1px dashed #cbd7dc; border-radius: 14px; color: var(--muted); text-align: center; background: white; }
-    .tutorials { padding-top: 38px; }
-    .article-card { padding: 0; overflow: hidden; }
-    .article-visual {
-      display: flex; align-items: end; min-height: 122px; padding: 18px;
-      background: linear-gradient(135deg, #e6eef3, #dcece7); color: var(--blue);
+    .tool-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px 10px;
+      border-bottom: 1px solid var(--line);
+      border-radius: 10px;
+      transition: background-color 0.18s ease, transform 0.18s ease;
     }
-    .article-visual span { font-size: 29px; }
-    .article-content { display: flex; flex: 1; flex-direction: column; padding: 20px; }
-    .article-content .tag { align-self: flex-start; margin-bottom: 11px; }
-    .article-content .btn { align-self: flex-start; margin-top: auto; min-height: 38px; padding: 8px 13px; font-size: 12px; }
+    .tool-row:hover {
+      background: var(--row-hover);
+    }
+    .logo-wrap {
+      position: relative;
+      width: 38px; height: 38px; flex: 0 0 38px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      display: grid; place-items: center;
+      overflow: hidden;
+      margin-top: 2px;
+    }
+    .logo-wrap img {
+      width: 24px; height: 24px; object-fit: contain; display: block;
+    }
+    .logo-fallback {
+      display: none; font-size: 13px; font-weight: 800; color: var(--accent);
+    }
+    .logo-wrap.is-fallback img { display: none; }
+    .logo-wrap.is-fallback .logo-fallback { display: block; }
+
+    .row-body { flex: 1; min-width: 0; }
+    .row-title-line {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+      margin-bottom: 4px;
+    }
+    .row-title {
+      margin: 0; font-size: 15.5px; font-weight: 750; letter-spacing: -0.015em;
+    }
+    .row-type {
+      font-size: 11px; font-weight: 700; color: var(--accent);
+      background: var(--accent-soft); padding: 1px 7px; border-radius: 5px;
+    }
+    .row-desc {
+      margin: 0 0 8px; color: var(--muted); font-size: 13px; line-height: 1.58;
+    }
+    .row-meta {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 8px;
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 11px; color: var(--subtle);
+      background: transparent; border: 1px solid var(--line);
+      padding: 1px 8px; border-radius: 999px; font-weight: 600;
+    }
+    .row-link {
+      font-size: 12.5px; font-weight: 750; color: var(--emerald);
+      display: inline-flex; align-items: center; gap: 3px; white-space: nowrap;
+      transition: transform 0.18s;
+    }
+    .tool-row:hover .row-link { transform: translateX(2px); }
+    .row-link:hover { text-decoration: underline; }
+
+    .empty-state {
+      display: none; padding: 32px; border: 1px dashed var(--line-strong);
+      border-radius: 12px; color: var(--muted); text-align: center;
+    }
+
+    /* 避坑教程与底部区块（无方块极简分割线风格） */
+    .guides-section {
+      padding-top: 32px; border-top: 1px solid var(--line);
+    }
+    .guides-list {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px; margin-top: 20px;
+    }
+    .guide-item {
+      padding: 18px 0;
+      border-top: 2px solid var(--line-strong);
+      display: flex; flex-direction: column;
+    }
+    .guide-tag {
+      font-size: 11px; font-weight: 800; color: var(--emerald);
+      letter-spacing: 0.05em; margin-bottom: 6px;
+    }
+    .guide-item h3 { margin: 0 0 8px; font-size: 16.5px; font-weight: 750; }
+    .guide-item p { margin: 0 0 14px; font-size: 13px; color: var(--muted); flex-grow: 1; }
     .notice {
-      margin: 28px 0 0; padding: 17px 19px; border: 1px solid #dce9e5;
-      border-radius: 13px; background: #edf5f2; color: #4f6964; font-size: 12px;
+      margin-top: 24px; padding: 14px 18px;
+      border-left: 3px solid var(--emerald);
+      background: var(--emerald-soft);
+      color: var(--muted); font-size: 12.5px; border-radius: 0 10px 10px 0;
     }
-    footer { margin-top: 34px; padding: 30px 0 34px; border-top: 1px solid var(--line); background: #fff; }
-    .footer-inner { display: flex; align-items: start; justify-content: space-between; gap: 28px; }
-    .footer-brand { font-weight: 800; font-size: 15px; }
-    .copyright { margin: 7px 0 0; color: #7a8992; font-size: 12px; }
-    .disclosure { max-width: 620px; margin: 0; color: #687983; font-size: 12px; line-height: 1.8; }
-    .disclosure strong { color: #415762; }
+
+    /* 工具提交与商务合作入口 */
+    .partner-cta-box {
+      margin: 44px auto 12px;
+      padding: 28px 24px;
+      border-top: 1px solid var(--line-strong);
+      border-bottom: 1px solid var(--line-strong);
+      background: linear-gradient(120deg, var(--accent-soft), var(--emerald-soft));
+      border-radius: 16px;
+      text-align: center;
+    }
+    .partner-cta-box h3 { margin: 0 0 8px; font-size: 18px; font-weight: 800; }
+    .partner-cta-box p {
+      margin: 0 auto 18px; max-width: 660px; font-size: 13.5px; color: var(--muted);
+    }
+    .partner-cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .partner-cta-mail { margin-top: 12px; font-size: 12px; color: var(--subtle); }
+
+    footer {
+      margin-top: 32px; padding: 28px 0 36px; border-top: 1px solid var(--line);
+    }
+    .footer-inner {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 28px;
+    }
+    .footer-brand { font-weight: 800; font-size: 14.5px; }
+    .copyright { margin: 6px 0 0; color: var(--subtle); font-size: 12px; }
+    .disclosure { max-width: 640px; margin: 0; color: var(--subtle); font-size: 12px; line-height: 1.7; }
+    .disclosure strong { color: var(--ink); }
+
     .back-top {
-      position: fixed; right: 22px; bottom: 22px; z-index: 10;
-      width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%;
-      background: white; color: var(--blue); box-shadow: var(--shadow);
-      cursor: pointer; opacity: 0; pointer-events: none; transform: translateY(8px); transition: .2s;
+      position: fixed; right: 22px; bottom: 22px; z-index: 20;
+      width: 40px; height: 40px; border: 1px solid var(--line-strong); border-radius: 50%;
+      background: var(--surface); color: var(--ink); box-shadow: var(--shadow-float);
+      cursor: pointer; opacity: 0; pointer-events: none; transform: translateY(8px); transition: 0.2s;
     }
     .back-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
-    @media (max-width: 960px) {
+
+    @media (max-width: 980px) {
       .nav-links { display: none; }
       .menu-toggle { display: inline-flex; }
       .nav-links.open {
-        display: flex; position: absolute; top: 71px; left: 0; right: 0;
-        padding: 12px 20px 17px; flex-direction: column; align-items: stretch; gap: 0;
-        background: white; border-bottom: 1px solid var(--line); box-shadow: 0 12px 18px rgba(20,40,50,.07);
+        display: flex; position: absolute; top: 64px; left: 0; right: 0;
+        padding: 12px 20px 16px; flex-direction: column; align-items: stretch; gap: 4px;
+        background: var(--surface); border-bottom: 1px solid var(--line);
       }
-      .nav-links.open a { padding: 10px 4px; }
+      .nav-links.open a { padding: 8px 4px; }
+      .hero-grid { grid-template-columns: 1fr; }
     }
-    @media (max-width: 800px) {
-      .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (max-width: 780px) {
+      .directory-list { grid-template-columns: 1fr; }
+      .guides-list { grid-template-columns: 1fr; }
       .footer-inner { flex-direction: column; }
     }
-    @media (max-width: 620px) {
-      .container { width: min(100% - 30px, var(--max)); }
-      .nav { min-height: 64px; }
-      .brand-name { font-size: 15px; }
-      .hero { padding: 35px 0 30px; }
-      .hero-inner { border-radius: 19px; }
-      .hero p { font-size: 14px; }
-      .section { padding: 26px 0 34px; }
-      .section-heading { align-items: start; flex-direction: column; }
-      .cards { grid-template-columns: 1fr; gap: 12px; }
-      .tool-card { padding: 19px; }
+    @media (max-width: 560px) {
+      .container { width: min(100% - 28px, var(--max)); }
       .search-wrap { max-width: none; flex-basis: 100%; }
-      .filter-btn { flex: 1 1 auto; }
-      .category { margin: 25px 0 31px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
     }
     [hidden] { display: none !important; }
-    /* 工具提交与商务合作模块 */
-    .partner-cta-box {
-      max-width: 1100px;
-      margin: 48px auto 28px;
-      padding: 28px 24px;
-      background: linear-gradient(145deg, rgba(30, 41, 59, 0.92), rgba(15, 23, 42, 0.96));
-      border: 1px solid rgba(148, 163, 184, 0.22);
-      border-radius: 16px;
-      text-align: center;
-      color: #f1f5f9;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
-    }
-    .partner-cta-box h3 {
-      margin: 0 0 10px;
-      font-size: 1.25rem;
-      color: #ffffff;
-    }
-    .partner-cta-box p {
-      margin: 0 auto 20px;
-      max-width: 680px;
-      font-size: 0.92rem;
-      line-height: 1.6;
-      color: #cbd5e1;
-    }
-    .partner-cta-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-    }
-    .partner-btn {
-      display: inline-block;
-      padding: 10px 20px;
-      border-radius: 10px;
-      font-size: 0.92rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-    .partner-btn:hover {
-      transform: translateY(-2px);
-      opacity: 0.92;
-    }
-    .partner-btn-submit {
-      background: #2563eb;
-      color: #ffffff;
-    }
-    .partner-btn-sponsor {
-      background: rgba(245, 158, 11, 0.16);
-      color: #fbbf24;
-      border: 1px solid rgba(245, 158, 11, 0.45);
-    }
-    .partner-cta-mail {
-      margin-top: 14px;
-      font-size: 0.82rem;
-      color: #94a3b8;
-    }
   </style>
 </head>
 <body>
   <header class="site-header">
     <div class="container nav">
-      <a class="brand" href="#" aria-label="全球 AI 与一人公司实用工具箱首页">
+      <a class="brand" href="#" aria-label="Home">
         <span class="brand-mark">AI</span>
-        <span class="brand-name">全球 AI 与一人公司实用工具箱</span>
+        <span class="brand-name" data-i18n="brand_name">Global AI & Solo Founder Toolbox</span>
       </a>
-      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
-      <nav class="nav-links" id="navLinks" aria-label="主导航">
-        <a href="#ai-tools">AI 效率</a>
-        <a href="#media-ai">视音与图像</a>
-        <a href="#dev-ai">AI 编程</a>
-        <a href="#build-tools">建站与自动化</a>
-        <a href="#network-tools">网络与安全</a>
-        <a href="#finance-tools">跨境收款</a>
-        <a href="#guides">避坑指南</a>
-        <a href="elevenlabs-guide.html">ElevenLabs 指南</a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#ai-tools" data-i18n="nav_ai">AI Efficiency</a>
+        <a href="#media-ai" data-i18n="nav_media">Video & Audio</a>
+        <a href="#dev-ai" data-i18n="nav_dev">AI Coding</a>
+        <a href="#build-tools" data-i18n="nav_build">Site & Automation</a>
+        <a href="#network-tools" data-i18n="nav_network">Network & Security</a>
+        <a href="#finance-tools" data-i18n="nav_finance">Cross-Border Pay</a>
+        <a href="#guides" data-i18n="nav_guides">Field Notes</a>
+        <a href="elevenlabs-guide.html" data-i18n="nav_eleven">ElevenLabs Guide</a>
       </nav>
+
+      <div class="nav-controls">
+        <button class="pill-btn" id="langToggle" type="button" aria-label="Switch Language">
+          🌐 <span id="langLabel">中文</span>
+        </button>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle Color Theme">
+          <span id="themeLabel">Dark</span>
+        </button>
+        <button class="pill-btn menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">☰</button>
+      </div>
     </div>
   </header>
 
   <main>
+    <!-- 无边框通透动态首屏 -->
     <section class="hero">
-      <div class="container">
-        <div class="hero-inner">
-          <div class="eyebrow">Solo Founder · AI Workflows · Global Tools</div>
-          <h1>少走弯路：精选高口碑 AI 创作、独立建站与效率变现工具</h1>
-          <p>兼顾一人公司高频变现刚需与全网 18 个实用数字领域。从 AI 助手、视音图像、代码开发、建站自动化到跨境收款、号卡通讯与在线小工具，帮你把时间花在真正出成果的地方。</p>
+      <canvas id="hero-canvas"></canvas>
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_eyebrow">SOLO FOUNDER · AI WORKFLOWS · GLOBAL TOOLS</span>
+          </div>
+          <h1 data-i18n-html="hero_h1">
+            Skip the Trial &amp; Error: <span class="gradient-text">High-ROI AI</span>, Indie Site &amp; Monetization Tools
+          </h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            Built for solo founders and creators across 18 practical digital domains—from AI voice, video, coding, and no-code automation to global payouts, eSIMs, and lightweight web utilities.
+          </p>
           <div class="hero-actions">
-            <a class="btn btn-light" href="#toolbox">浏览全部工具 <span aria-hidden="true">↓</span></a>
-            <a class="btn" href="elevenlabs-guide.html">ElevenLabs 避坑与优惠指南 <span aria-hidden="true">↗</span></a>
-            <a class="btn btn-ghost" href="#guides">查看避坑指南 <span aria-hidden="true">↓</span></a>
+            <a class="btn" href="#toolbox" data-i18n="hero_cta_all">Explore All 48 Tools ↓</a>
+            <a class="btn btn-emerald" href="elevenlabs-guide.html" data-i18n="hero_cta_eleven">ElevenLabs Setup &amp; Deal ↗</a>
+            <a class="btn btn-outline" href="#guides" data-i18n="hero_cta_guides">Field Notes ↓</a>
           </div>
         </div>
+
+        <!-- 右侧动态精选轮播窗 -->
+        <aside class="showcase" id="showcaseBox" aria-label="Featured Workflow Picks">
+          <div class="showcase-top">
+            <span data-i18n="showcase_kicker">FEATURED WORKFLOW PICKS</span>
+            <div class="showcase-dots" id="showcaseDots">
+              <button class="active" type="button" data-slide="0" aria-label="Slide 1"></button>
+              <button type="button" data-slide="1" aria-label="Slide 2"></button>
+              <button type="button" data-slide="2" aria-label="Slide 3"></button>
+            </div>
+          </div>
+
+          <div class="slide-item active" data-panel="0">
+            <div class="slide-head">
+              <img class="slide-logo" src="https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=128" alt="ElevenLabs Logo">
+              <div>
+                <span class="slide-badge" data-i18n="s1_tag">AI VOICE &amp; DUBBING · EDITOR'S PICK</span>
+                <div class="slide-title">ElevenLabs</div>
+              </div>
+            </div>
+            <p class="slide-desc" data-i18n="s1_desc">Studio-grade voice synthesis and multilingual cloning for faceless videos and podcasts. Free tier to test; paid tiers unlock commercial licensing.</p>
+            <div class="slide-foot">
+              <span class="slide-meta" data-i18n="s1_meta">Verified in daily creator workflow</span>
+              <a class="slide-cta" href="https://try.elevenlabs.io/abxe2czjlsg2" target="_blank" rel="nofollow sponsored noopener noreferrer" data-i18n="visit_site">Visit Official Site ↗</a>
+            </div>
+          </div>
+
+          <div class="slide-item" data-panel="1">
+            <div class="slide-head">
+              <img class="slide-logo" src="https://www.google.com/s2/favicons?domain=fliki.ai&sz=128" alt="Fliki Logo">
+              <div>
+                <span class="slide-badge" data-i18n="s2_tag">SCRIPT TO VIDEO · FAST</span>
+                <div class="slide-title">Fliki</div>
+              </div>
+            </div>
+            <p class="slide-desc" data-i18n="s2_desc">Turn scripts or blog posts into narrated short videos with AI voices, stock clips, and auto-captions in minutes—no timeline editing required.</p>
+            <div class="slide-foot">
+              <span class="slide-meta" data-i18n="s2_meta">Multilingual Shorts &amp; Reels</span>
+              <a class="slide-cta" href="https://fliki.ai?via=sonny" target="_blank" rel="nofollow sponsored noopener noreferrer" data-i18n="visit_site">Visit Official Site ↗</a>
+            </div>
+          </div>
+
+          <div class="slide-item" data-panel="2">
+            <div class="slide-head">
+              <img class="slide-logo" src="https://www.google.com/s2/favicons?domain=chatbase.co&sz=128" alt="Chatbase Logo">
+              <div>
+                <span class="slide-badge" data-i18n="s3_tag">AI KNOWLEDGE CHATBOT · EMBED</span>
+                <div class="slide-title">Chatbase</div>
+              </div>
+            </div>
+            <p class="slide-desc" data-i18n="s3_desc">Upload docs, FAQs, or URLs to train a custom AI support and product-guide agent, then embed it on any website in minutes.</p>
+            <div class="slide-foot">
+              <span class="slide-meta" data-i18n="s3_meta">No-code website widget</span>
+              <a class="slide-cta" href="https://link.chatbase.co/sonny-zhu" target="_blank" rel="nofollow sponsored noopener noreferrer" data-i18n="visit_site">Visit Official Site ↗</a>
+            </div>
+          </div>
+        </aside>
       </div>
     </section>
 
+    <!-- 全部 18 领域 / 9 大分类工具导航 -->
     <section class="section" id="toolbox">
       <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker">TOOLBOX · 18 DOMAINS</p>
-            <h2>实用工具导航</h2>
-            <p class="section-desc">支持关键词搜索与分类筛选；部分链接为官方入口或已开通/待接入的推广链接，请按需选用。</p>
-          </div>
-        </div>
+        <p class="section-kicker" data-i18n="dir_kicker">TOOLBOX · 18 DOMAINS · 48 CURATED TOOLS</p>
+        <h2 data-i18n="dir_title">Practical Tools Directory</h2>
+        <p class="section-desc" data-i18n="dir_desc">Search in English or Chinese, or filter by category. Outbound links include official sites and verified partner links at zero extra cost to you.</p>
+
         <div class="toolbar" role="search">
           <label class="search-wrap">
             <span aria-hidden="true">⌕</span>
-            <input class="search" id="toolSearch" type="search" placeholder="搜索工具名称、用途或关键词…" aria-label="搜索工具">
+            <input class="search" id="toolSearch" type="search" placeholder="Search tools, use cases, or keywords..." data-i18n-placeholder="search_ph" aria-label="Search tools">
           </label>
-          <button class="filter-btn active" data-filter="all" aria-pressed="true">全部 (18 领域)</button>
-          <button class="filter-btn" data-filter="ai" aria-pressed="false">AI 效率与助手</button>
-          <button class="filter-btn" data-filter="media" aria-pressed="false">视音图像与设计</button>
-          <button class="filter-btn" data-filter="dev" aria-pressed="false">AI 编程与开源</button>
-          <button class="filter-btn" data-filter="build" aria-pressed="false">建站与自动化</button>
-          <button class="filter-btn" data-filter="network" aria-pressed="false">网络与账号安全</button>
-          <button class="filter-btn" data-filter="finance" aria-pressed="false">跨境收款与号卡</button>
-          <button class="filter-btn" data-filter="growth" aria-pressed="false">社媒运营与营销</button>
-          <button class="filter-btn" data-filter="office" aria-pressed="false">办公翻译与小工具</button>
+          <button class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="f_all">All (18 Domains)</button>
+          <button class="filter-btn" data-filter="ai" aria-pressed="false" data-i18n="f_ai">AI &amp; Assistants</button>
+          <button class="filter-btn" data-filter="media" aria-pressed="false" data-i18n="f_media">Video, Audio &amp; Design</button>
+          <button class="filter-btn" data-filter="dev" aria-pressed="false" data-i18n="f_dev">AI Coding &amp; Open Source</button>
+          <button class="filter-btn" data-filter="build" aria-pressed="false" data-i18n="f_build">Sites &amp; Automation</button>
+          <button class="filter-btn" data-filter="network" aria-pressed="false" data-i18n="f_network">Network &amp; Security</button>
+          <button class="filter-btn" data-filter="finance" aria-pressed="false" data-i18n="f_finance">Payouts &amp; eSIMs</button>
+          <button class="filter-btn" data-filter="growth" aria-pressed="false" data-i18n="f_growth">Growth &amp; Remote Work</button>
+          <button class="filter-btn" data-filter="office" aria-pressed="false" data-i18n="f_office">Docs, Translation &amp; Utils</button>
         </div>
 
-        <!-- 1. AI 效率与助手 -->
-        <section class="category" id="ai-tools" data-category="ai">
-          <div class="category-head">
-            <div class="category-icon" aria-hidden="true">✦</div>
-            <div><h3>1. AI 效率与创作助手</h3><p>对话推理、深度搜索、长文润色、配音与知识库整理</p></div>
+        <div id="directoryContainer"></div>
+        <div class="empty-state" id="emptyState" data-i18n="empty_state">No matching tools found. Try another keyword or switch category.</div>
+
+        <!-- 精选避坑教程 -->
+        <section class="guides-section" id="guides">
+          <p class="section-kicker">FIELD NOTES</p>
+          <h2 data-i18n="guides_title">Practical Setup &amp; Pitfall Guides</h2>
+          <p class="section-desc" data-i18n="guides_desc">Real-world workflows and key checks before committing to paid subscriptions.</p>
+
+          <div class="guides-list">
+            <article class="guide-item">
+              <span class="guide-tag" data-i18n="g1_tag">AI VOICE WORKFLOW</span>
+              <h3 data-i18n="g1_h">ElevenLabs Setup, Licensing &amp; Deal Guide</h3>
+              <p data-i18n="g1_p">Covers character quotas, voice cloning, commercial rights, and billing tips before upgrading to a paid plan.</p>
+              <a class="row-link" href="elevenlabs-guide.html" data-i18n="read_guide">Read Full Guide ↗</a>
+            </article>
+            <article class="guide-item">
+              <span class="guide-tag" data-i18n="g2_tag">INDIE WEB</span>
+              <h3 data-i18n="g2_h">Launch Your First Static Site at Zero Cost</h3>
+              <p data-i18n="g2_p">Step-by-step path from a clean HTML page and GitHub repo to global CDN hosting and custom domain setup.</p>
+              <a class="row-link" href="#build-tools" data-i18n="explore_stack">Explore Hosting Stack ↓</a>
+            </article>
+            <article class="guide-item">
+              <span class="guide-tag" data-i18n="g3_tag">ACCOUNT HYGIENE</span>
+              <h3 data-i18n="g3_h">Safely Register &amp; Maintain Global AI Accounts</h3>
+              <p data-i18n="g3_p">Follow platform terms, keep profile details consistent, enable 2FA and recovery emails, and avoid gray-market accounts.</p>
+              <a class="row-link" href="#network-tools" data-i18n="explore_sec">Explore Security Tools ↓</a>
+            </article>
           </div>
-          <div class="cards">
-            <article class="tool-card" data-search="elevenlabs ai 配音 语音 合成 旁白 视频 paypal 站长首选">
-              <div class="card-top"><span class="tool-symbol">11</span><span class="card-type">AI 语音合成 · 站长实测首选</span></div>
-              <h4>ElevenLabs</h4>
-              <p>海外短视频与播客配音首选，支持中文克隆音色转地道英语；免费版可试用，付费版解锁商用无版权风险。</p>
-              <div class="tags"><span class="tag">站长实测首选</span><span class="tag">一人公司刚需</span></div>
-              <a class="btn" href="https://try.elevenlabs.io/abxe2czjlsg2" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="chatgpt openai 对话 写作 研究 编程">
-              <div class="card-top"><span class="tool-symbol">G</span><span class="card-type">AI 助手</span></div>
-              <h4>ChatGPT</h4>
-              <p>适合头脑风暴、资料整理、文案初稿与代码辅助，一个入口处理多种日常任务。</p>
-              <div class="tags"><span class="tag">全能对话</span><span class="tag">效率提升</span></div>
-              <a class="btn" href="https://chatgpt.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="claude anthropic 长文 阅读 分析 写作">
-              <div class="card-top"><span class="tool-symbol">C</span><span class="card-type">AI 助手</span></div>
-              <h4>Claude</h4>
-              <p>擅长长文本阅读、结构化分析和自然表达，适合处理文档、梳理思路与内容润色。</p>
-              <div class="tags"><span class="tag">内容编辑</span><span class="tag">深度阅读</span></div>
-              <a class="btn" href="https://claude.ai" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="gemini google ai 助手 多模态 视频 图片 写作">
-              <div class="card-top"><span class="tool-symbol">✦</span><span class="card-type">AI 助手</span></div>
-              <h4>Google Gemini</h4>
-              <p>支持长上下文对话、多模态识图与代码协作，适合日常查询、资料整理与高效建站辅助。</p>
-              <div class="tags"><span class="tag">多模态</span><span class="tag">建站辅助</span></div>
-              <a class="btn" href="https://gemini.google.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="perplexity poe ai 搜索 调研 信源 聚合">
-              <div class="card-top"><span class="tool-symbol">P</span><span class="card-type">AI 搜索与聚合</span></div>
-              <h4>Perplexity / Felo / Poe</h4>
-              <p>带实时信源引用的 AI 搜索与跨境多语言聚合入口，适合快速查资料、做市场调研与对比模型效果。</p>
-              <div class="tags"><span class="tag">实时搜索</span><span class="tag">资料调研</span></div>
-              <a class="btn" href="https://www.perplexity.ai" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="notebooklm google 免费 知识库 笔记 播客">
-              <div class="card-top"><span class="tool-symbol">NL</span><span class="card-type">AI 知识库</span></div>
-              <h4>NotebookLM</h4>
-              <p>Google 推出的免费 AI 资料整理工具，上传 PDF、网页或音视频即可总结问答并生成播客。</p>
-              <div class="tags"><span class="tag">免费实用</span><span class="tag">资料归档</span></div>
-              <a class="btn" href="https://notebooklm.google.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="jasper copy.ai ai 写作 文案 营销 推广">
-              <div class="card-top"><span class="tool-symbol">CP</span><span class="card-type">AI 营销写作</span></div>
-              <h4>Jasper AI / Copy.ai</h4>
-              <p>面向营销文案、社媒推广与内容工作流的 AI 写作工具，适合批量起草广告与推广文案。</p>
-              <div class="tags"><span class="tag">营销文案</span><span class="tag">内容生产</span></div>
-              <a class="btn" href="https://www.jasper.ai" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="gamma ai ppt 演示 文稿 文档 排版">
-              <div class="card-top"><span class="tool-symbol">Gm</span><span class="card-type">AI 演示排版</span></div>
-              <h4>Gamma</h4>
-              <p>输入主题或大纲即可快速生成结构清晰的演示文稿、文档与单页展示，省去手动排版时间。</p>
-              <div class="tags"><span class="tag">快速汇报</span><span class="tag">可视化排版</span></div>
-              <a class="btn" href="https://gamma.app" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="deepseek qwen 深度求索 通义千问 推理 编程 开源大模型">
-              <div class="card-top"><span class="tool-symbol">DS</span><span class="card-type">前沿推理大模型</span></div>
-              <h4>DeepSeek / Qwen</h4>
-              <p>高性价比与开源推理主力模型，擅长复杂逻辑推理、代码编写与中英跨境内容处理。</p>
-              <div class="tags"><span class="tag">深度推理</span><span class="tag">高性价比</span></div>
-              <a class="btn" href="https://chat.deepseek.com" target="_blank" rel="noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="manus genspark operator computer use ai agent 智能体 自动执行 调研 浏览器 browser use openclaw">
-              <div class="card-top"><span class="tool-symbol">AG</span><span class="card-type">第四层 · 自主智能体</span></div>
-              <h4>Manus / Genspark（AI Agent）</h4>
-              <p>第四层自主执行管家（含 Manus、Genspark、OpenAI Operator、Claude Computer Use 及开源 Browser Use / OpenClaw），自动操作浏览器调研与执行任务。</p>
-              <div class="tags"><span class="tag">AI Agent</span><span class="tag">全自动闭环</span></div>
-              <a class="btn" href="https://manus.im" target="_blank" rel="noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="comfyui dify coze 扣子 节点 工作流 智能体 编排 批量出图 本地部署">
-              <div class="card-top"><span class="tool-symbol">WF</span><span class="card-type">节点工作流与智能体搭建</span></div>
-              <h4>ComfyUI / Dify / Coze</h4>
-              <p>可视化节点式编排工具：ComfyUI 主攻高精度 AI 图像与视频批量流水线，Dify 与 Coze 用于零代码搭建专属智能体。</p>
-              <div class="tags"><span class="tag">可视化节点</span><span class="tag">智能体搭建</span></div>
-              <a class="btn" href="https://www.comfy.org" target="_blank" rel="noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="fliki ai 配音 视频 短视频 图文转视频">
-              <div class="card-top"><span class="tool-symbol">FL</span><span class="card-type">AI 视频与配音</span></div>
-              <h4>Fliki</h4>
-              <p>多语种自然人声配音与图文/脚本转视频工具，适合快速制作短视频、口播与多语言视频素材。</p>
-              <div class="tags"><span class="tag">图文转视频</span><span class="tag">多语种配音</span></div>
-              <a class="btn" href="https://fliki.ai?via=sonny" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="chatbase ai 客服 机器人 知识库 问答 网站">
-              <div class="card-top"><span class="tool-symbol">CB</span><span class="card-type">AI 知识库客服</span></div>
-              <h4>Chatbase</h4>
-              <p>上传文档、FAQ 或网址即可快速训练专属 AI 问答与网站客服机器人，适合独立站与产品答疑。</p>
-              <div class="tags"><span class="tag">知识库问答</span><span class="tag">网站客服</span></div>
-              <a class="btn" href="https://link.chatbase.co/sonny-zhu" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="rytr ai 写作 文案 邮件 社媒 营销">
-              <div class="card-top"><span class="tool-symbol">RY</span><span class="card-type">AI 文案写作</span></div>
-              <h4>Rytr</h4>
-              <p>模板丰富、上手轻量的 AI 写作工具，适合快速起草营销短文、邮件、社媒文案与基础草稿。</p>
-              <div class="tags"><span class="tag">快速起草</span><span class="tag">营销文案</span></div>
-              <a class="btn" href="https://rytr.me?via=sonny-zhu" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
+
+          <div class="notice" data-i18n="notice_text">
+            Note: Tool availability, pricing, supported regions, and terms may change over time. Always verify current details on the official vendor website and never share passwords or 2FA codes.
           </div>
         </section>
 
-        <!-- 2. AI 视频、图像、音频与设计素材 -->
-        <section class="category" id="media-ai" data-category="media">
-          <div class="category-head">
-            <div class="category-icon" aria-hidden="true">🎬</div>
-            <div><h3>2. AI 视频、图像、音频与设计素材</h3><p>短视频创作、数字人口播、音乐生成、平面设计与免版权素材</p></div>
+        <!-- 工具提交与商务合作入口 -->
+        <section class="partner-cta-box" aria-label="Submit a Tool and Sponsorship">
+          <h3 data-i18n="partner_h">Submit a Tool &amp; Sponsorship</h3>
+          <p data-i18n="partner_p">
+            Indie makers and AI teams are welcome to submit high-utility tools for free listing. Reach out directly for featured placement, fast-track review, or banner sponsorship.
+          </p>
+          <div class="partner-cta-actions">
+            <a class="btn" href="mailto:sonnyzhu07@gmail.com?subject=Submit%20a%20Tool%20%2F%20%E6%8F%90%E4%BA%A4%E6%96%B0%E5%B7%A5%E5%85%B7&body=Tool%20Name%20%2F%20%E5%B7%A5%E5%85%B7%E5%90%8D%E7%A7%B0%3A%0AWebsite%20URL%20%2F%20%E5%AE%98%E7%BD%91%E9%93%BE%E6%8E%A5%3A%0ACategory%20%2F%20%E6%89%80%E5%B1%9E%E5%88%86%E7%B1%BB%3A%0ABrief%20Description%20%2F%20%E4%B8%80%E5%8F%A5%E8%AF%9D%E4%BB%8B%E7%BB%8D%3A" data-i18n="partner_btn1">
+              + Submit a Tool
+            </a>
+            <a class="btn btn-outline" href="mailto:sonnyzhu07@gmail.com?subject=Sponsorship%20%26%20Featured%20Listing%20%2F%20%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C&body=Brand%20%2F%20%E5%93%81%E7%89%8C%E6%88%96%E5%B7%A5%E5%85%B7%E5%90%8D%E7%A7%B0%3A%0AWebsite%20URL%20%2F%20%E5%AE%98%E7%BD%91%E9%93%BE%E6%8E%A5%3A%0ACooperation%20Type%20(Featured%20%2F%20Fast-Track%20%2F%20Banner)%3A%0ABudget%20%26%20Duration%3A" data-i18n="partner_btn2">
+              ★ Featured &amp; Sponsorship
+            </a>
           </div>
-          <div class="cards">
-            <article class="tool-card" data-search="heygen ai 数字人 视频 翻译 口播 出海">
-              <div class="card-top"><span class="tool-symbol">HG</span><span class="card-type">AI 数字人</span></div>
-              <h4>HeyGen</h4>
-              <p>热门 AI 数字人口播与多语言视频翻译工具，适合海外短视频、产品介绍与本地化传播。</p>
-              <div class="tags"><span class="tag">数字人</span><span class="tag">视频出海</span></div>
-              <a class="btn" href="https://www.heygen.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="midjourney flux sora veo hailuo 海螺 luma runway 可灵 图像 视频生成">
-              <div class="card-top"><span class="tool-symbol">MJ</span><span class="card-type">AI 图像与视频生成</span></div>
-              <h4>Midjourney / FLUX.1 / Sora / Veo</h4>
-              <p>覆盖顶尖生图（Midjourney、FLUX.1）与一线视频模型（Sora、Veo、可灵、海螺 AI、Luma、Runway），满足跨境视觉创作。</p>
-              <div class="tags"><span class="tag">旗舰视觉</span><span class="tag">短视频素材</span></div>
-              <a class="btn" href="https://www.midjourney.com" target="_blank" rel="noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="suno udio descript capcut 音乐 配乐 剪辑 字幕">
-              <div class="card-top"><span class="tool-symbol">SN</span><span class="card-type">AI 音乐与智能剪辑</span></div>
-              <h4>Suno / Udio / Descript</h4>
-              <p>输入提示词即可生成商用级原创背景音乐与人声歌曲（Suno、Udio），搭配 Descript 与 CapCut 文本化快速剪辑。</p>
-              <div class="tags"><span class="tag">原创配乐</span><span class="tag">效率剪辑</span></div>
-              <a class="btn" href="https://suno.com" target="_blank" rel="noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="canva figma photopea 在线 设计 平面 原型">
-              <div class="card-top"><span class="tool-symbol">Cv</span><span class="card-type">在线设计</span></div>
-              <h4>Canva / Figma / Photopea</h4>
-              <p>日常封面、海报、界面原型与免安装修图工具，无需重型软件即可完成常见视觉设计。</p>
-              <div class="tags"><span class="tag">封面设计</span><span class="tag">网页修图</span></div>
-              <a class="btn" href="https://www.canva.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="unsplash pexels pixabay 无版权 图片 素材">
-              <div class="card-top"><span class="tool-symbol">Img</span><span class="card-type">无版权图库</span></div>
-              <h4>Unsplash / Pexels / Pixabay</h4>
-              <p>常用的高清免费图片与视频素材库，适合搭配文章、落地页或社媒内容使用（请留意各站授权说明）。</p>
-              <div class="tags"><span class="tag">高清素材</span><span class="tag">免费图库</span></div>
-              <a class="btn" href="https://unsplash.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="lucide heroicons undraw 图标 插画 矢量">
-              <div class="card-top"><span class="tool-symbol">✎</span><span class="card-type">图标与插画</span></div>
-              <h4>Lucide / Heroicons / unDraw</h4>
-              <p>简洁的网页图标与矢量插画资源，适合个人网站、导航页与文档配图，保持界面清爽统一。</p>
-              <div class="tags"><span class="tag">网页图标</span><span class="tag">矢量插画</span></div>
-              <a class="btn" href="https://lucide.dev" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-          </div>
+          <div class="partner-cta-mail">Direct Contact: sonnyzhu07@gmail.com</div>
         </section>
-
-        <!-- 3. AI 编程、开源模型与 API -->
-        <section class="category" id="dev-ai" data-category="dev">
-          <div class="category-head">
-            <div class="category-icon" aria-hidden="true">&lt;/&gt;</div>
-            <div><h3>3. AI 编程、本地部署与开源模型</h3><p>AI 编辑器、前端生成、开源权重模型、本地运行与多模型接口</p></div>
-          </div>
-          <div class="cards">
-            <article class="tool-card" data-search="cursor windsurf claude code ai 编程 代码 编辑器">
-              <div class="card-top"><span class="tool-symbol">IDE</span><span class="card-type">AI 编程</span></div>
-              <h4>Cursor / Windsurf / Claude Code</h4>
-              <p>主流 AI 代码编辑器与命令行编程助手，支持自然语言改代码、写脚本与排查网页问题。</p>
-              <div class="tags"><span class="tag">效率写码</span><span class="tag">独立开发</span></div>
-              <a class="btn" href="https://www.cursor.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="v0 bolt lovable vercel 前端 生成 网页">
-              <div class="card-top"><span class="tool-symbol">v0</span><span class="card-type">前端快速生成</span></div>
-              <h4>v0.dev / Bolt.new</h4>
-              <p>通过描述界面需求快速生成网页与原型代码，适合快速验证产品想法或制作单页工具。</p>
-              <div class="tags"><span class="tag">快速原型</span><span class="tag">前端生成</span></div>
-              <a class="btn" href="https://v0.dev" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="hugging face ollama lm studio comfyui 本地 部署 开源 模型">
-              <div class="card-top"><span class="tool-symbol">HF</span><span class="card-type">开源与本地部署</span></div>
-              <h4>Hugging Face / Ollama / ComfyUI</h4>
-              <p>开源模型社区、本地大模型运行工具与节点式视觉工作流，适合喜欢折腾本地算力与自定义流程的玩家。</p>
-              <div class="tags"><span class="tag">开源生态</span><span class="tag">本地运行</span></div>
-              <a class="btn" href="https://ollama.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="openrouter groq api 模型 聚合 接口">
-              <div class="card-top"><span class="tool-symbol">API</span><span class="card-type">模型接口聚合</span></div>
-              <h4>OpenRouter / Groq</h4>
-              <p>统一的模型接口路由与高速推理服务，方便开发者按需切换不同模型、控制调用成本。</p>
-              <div class="tags"><span class="tag">API 聚合</span><span class="tag">开发者</span></div>
-              <a class="btn" href="https://openrouter.ai" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-          </div>
-        </section>
-
-        <!-- 4. 建站、域名、主机、云服务器与自动化 -->
-        <section class="category" id="build-tools" data-category="build">
-          <div class="category-head">
-            <div class="category-icon" aria-hidden="true">⌘</div>
-            <div><h3>4. 建站、域名、主机、云服务器与自动化</h3><p>静态托管、可视化建站、域名注册、VPS 云主机与工作流串联</p></div>
-          </div>
-          <div class="cards">
-            <article class="tool-card" data-search="github pages cloudflare pages 免费 托管 静态网站 cdn">
-              <div class="card-top"><span class="tool-symbol">GH</span><span class="card-type">托管与 CDN</span></div>
-              <h4>GitHub Pages / Cloudflare</h4>
-              <p>静态网站免费托管与全球 DNS/CDN 加速基建，适合个人导航站、作品集与轻量页面起步。</p>
-              <div class="tags"><span class="tag">低成本起步</span><span class="tag">CDN 加速</span></div>
-              <a class="btn" href="https://pages.github.com" target="_blank" rel="nofollow sponsored noopener noreferrer">查看搭建教程 ↗</a>
-            </article>
-            <article class="tool-card" data-search="webflow framer 可视化 建站 无代码 落地页">
-              <div class="card-top"><span class="tool-symbol">WF</span><span class="card-type">可视化建站</span></div>
-              <h4>Webflow / Framer</h4>
-              <p>现代可视化网站与落地页设计平台，适合追求设计质感、响应式排版与独立品牌官网的用户。</p>
-              <div class="tags"><span class="tag">无代码建站</span><span class="tag">落地页</span></div>
-              <a class="btn" href="https://webflow.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="独立域名 注册 dns 域名 品牌 namecheap paypal">
-              <div class="card-top"><span class="tool-symbol">.com</span><span class="card-type">域名服务</span></div>
-              <h4>Namecheap 独立域名</h4>
-              <p>拥有便于记忆的专属网址，建立个人品牌入口；购买前留意续费价格与域名隐私保护。</p>
-              <div class="tags"><span class="tag">域名注册</span><span class="tag">支持 PayPal</span></div>
-              <a class="btn" href="https://www.namecheap.com" target="_blank" rel="nofollow sponsored noopener noreferrer">查看选购建议 ↗</a>
-            </article>
-            <article class="tool-card" data-search="hostinger cloudways 主机 建站 云服务器 独立站 paypal">
-              <div class="card-top"><span class="tool-symbol">H</span><span class="card-type">网站主机</span></div>
-              <h4>Hostinger / Cloudways</h4>
-              <p>适合个人博客、内容站与轻量业务起步的海外主机与托管云方案，上手门槛相对友好。</p>
-              <div class="tags"><span class="tag">建站主机</span><span class="tag">支持 PayPal</span></div>
-              <a class="btn" href="https://www.hostinger.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="vultr digitalocean vps 云服务器 部署 节点">
-              <div class="card-top"><span class="tool-symbol">VPS</span><span class="card-type">云服务器</span></div>
-              <h4>Vultr / DigitalOcean</h4>
-              <p>常见的按量计费海外云服务器（VPS），适合部署后端服务、自建应用或实验环境。</p>
-              <div class="tags"><span class="tag">按量计费</span><span class="tag">服务器部署</span></div>
-              <a class="btn" href="https://www.vultr.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="make n8n zapier 自动化 no-code 工作流 表单 邮件">
-              <div class="card-top"><span class="tool-symbol">⚙</span><span class="card-type">工作流自动化</span></div>
-              <h4>Make / n8n / Zapier</h4>
-              <p>把表单收集、消息提醒、表格同步与 AI 处理串联起来，减少重复手动操作，先跑通一个小流程。</p>
-              <div class="tags"><span class="tag">无代码自动化</span><span class="tag">开源与云端</span></div>
-              <a class="btn" href="https://www.make.com" target="_blank" rel="nofollow sponsored noopener noreferrer">查看工具指南 ↗</a>
-            </article>
-          </div>
-        </section>
-
-        <!-- 5. 网络代理、隐私与账号安全 -->
-        <section class="category" id="network-tools" data-category="network">
-          <div class="category-head">
-            <div class="category-icon" aria-hidden="true">⌁</div>
-            <div><h3>5. 网络代理、隐私与账号安全</h3><p>客户端选型、加密套件、密码管理、双重验证与基础网络检查</p></div>
-          </div>
-          <div class="cards">
-            <article class="tool-card" data-search="轻量 代理 客户端 对比 老旧电脑 资源占用 sing-box">
-              <div class="card-top"><span class="tool-symbol">⇄</span><span class="card-type">客户端选择</span></div>
-              <h4>轻量代理客户端对比</h4>
-              <p>从内存占用、系统兼容性、更新维护和配置难度几个维度，判断哪类客户端更适合自己的设备。</p>
-              <div class="tags"><span class="tag">老旧电脑</span><span class="tag">新手入门</span></div>
-              <a class="btn" href="https://github.com/SagerNet/sing-box" target="_blank" rel="nofollow sponsored noopener noreferrer">查看对比教程 ↗</a>
-            </article>
-            <article class="tool-card" data-search="proton 质子 加密 邮箱 vpn pass 隐私安全 paypal">
-              <div class="card-top"><span class="tool-symbol">P</span><span class="card-type">隐私与安全</span></div>
-              <h4>Proton（Mail / VPN / Pass）</h4>
-              <p>瑞士隐私安全套件（加密邮箱、VPN 与密码/云端保护），适合搭建独立海外账号体系。</p>
-              <div class="tags"><span class="tag">隐私安全</span><span class="tag">支持 PayPal</span></div>
-              <a class="btn" href="https://proton.me" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="surfshark nordvpn 网络安全 隐私 跨区 多设备 paypal">
-              <div class="card-top"><span class="tool-symbol">SS</span><span class="card-type">网络安全</span></div>
-              <h4>Surfshark / NordVPN</h4>
-              <p>主流海外网络隐私与安全服务，支持多设备与常规线上支付，适合对比带宽、地区与套餐规则。</p>
-              <div class="tags"><span class="tag">多端防护</span><span class="tag">支持 PayPal</span></div>
-              <a class="btn" href="https://surfshark.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="bitwarden 1password 密码 管理 账号 安全">
-              <div class="card-top"><span class="tool-symbol">🔑</span><span class="card-type">密码管理</span></div>
-              <h4>Bitwarden / 1Password</h4>
-              <p>管理多平台复杂密码与 2FA 密钥的工具，降低弱密码和重复密码带来的账号被盗风险。</p>
-              <div class="tags"><span class="tag">密码保险箱</span><span class="tag">账号安全</span></div>
-              <a class="btn" href="https://bitwarden.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="海外 邮箱 注册 账号 安全 恢复验证">
-              <div class="card-top"><span class="tool-symbol">@</span><span class="card-type">账号准备</span></div>
-              <h4>海外邮箱与账号准备</h4>
-              <p>了解邮箱选择、恢复方式、双重验证和资料一致性，建立可长期维护的账号基础。</p>
-              <div class="tags"><span class="tag">账号管理</span><span class="tag">安全意识</span></div>
-              <a class="btn" href="https://proton.me/mail" target="_blank" rel="nofollow sponsored noopener noreferrer">查看准备清单 ↗</a>
-            </article>
-            <article class="tool-card" data-search="网络 隐私 DNS HTTPS 双重验证 安全 检测">
-              <div class="card-top"><span class="tool-symbol">盾</span><span class="card-type">基础安全检查</span></div>
-              <h4>网络与隐私基础检查</h4>
-              <p>认识 HTTPS、DNS、IP 与泄露检测，养成先核查网络状态再登录重要账号的习惯。</p>
-              <div class="tags"><span class="tag">隐私保护</span><span class="tag">基础配置</span></div>
-              <a class="btn" href="https://ipleak.net" target="_blank" rel="nofollow sponsored noopener noreferrer">查看安全指南 ↗</a>
-            </article>
-          </div>
-        </section>
-
-        <!-- 6. 跨境收款与全球通讯号卡 -->
-        <section class="category" id="finance-tools" data-category="finance">
-          <div class="category-head">
-            <div class="category-icon" aria-hidden="true">💳</div>
-            <div><h3>6. 跨境收款、金融与全球通讯号卡</h3><p>多币种账户、独立站收单、虚拟卡参考与海外实体/eSIM 号卡</p></div>
-          </div>
-          <div class="cards">
-            <article class="tool-card" data-search="paypal wise payoneer airwallex 跨境 收款 换汇 多币种">
-              <div class="card-top"><span class="tool-symbol">FX</span><span class="card-type">跨境账户与收款</span></div>
-              <h4>PayPal / Wise / Payoneer</h4>
-              <p>海外订阅支付、联盟佣金接收与多币种换汇常用渠道，使用前需留意实名认证、费率与地区规则。</p>
-              <div class="tags"><span class="tag">多币种</span><span class="tag">佣金收款</span></div>
-              <a class="btn" href="https://www.paypal.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="stripe lemon squeezy 独立站 收单 数字产品 订阅">
-              <div class="card-top"><span class="tool-symbol">$</span><span class="card-type">在线收单与售卖</span></div>
-              <h4>Stripe / Lemon Squeezy</h4>
-              <p>面向独立站、SaaS 与数字商品（电子书、模板、工具授权）的在线支付与税务处理方案。</p>
-              <div class="tags"><span class="tag">数字商品</span><span class="tag">在线收单</span></div>
-              <a class="btn" href="https://www.lemonsqueezy.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="club sim giffgaff ultra mobile vodafone airalo esim 海外号卡 漫游">
-              <div class="card-top"><span class="tool-symbol">SIM</span><span class="card-type">海外号卡与 eSIM</span></div>
-              <h4>Club Sim / giffgaff / Airalo</h4>
-              <p>常见海外实体卡与旅行 eSIM 方案参考，关注保号周期、漫游资费与短信接收稳定性，避免盲目囤卡。</p>
-              <div class="tags"><span class="tag">号卡保号</span><span class="tag">eSIM 漫游</span></div>
-              <a class="btn" href="https://www.giffgaff.com" target="_blank" rel="nofollow sponsored noopener noreferrer">了解方案 ↗</a>
-            </article>
-          </div>
-        </section>
-
-        <!-- 7. 跨境电商、SEO 统计与邮件营销 -->
-        <section class="category" id="growth-tools" data-category="growth">
-          <div class="category-head">
-            <div class="category-icon" aria-hidden="true">📈</div>
-            <div><h3>7. 跨境电商、SEO 统计与邮件营销</h3><p>独立站卖货、数字产品分发、访客流量统计、搜索引擎收录与邮件订阅</p></div>
-          </div>
-          <div class="cards">
-            <article class="tool-card" data-search="shopify gumroad printful 跨境电商 独立站 数字商品 pod">
-              <div class="card-top"><span class="tool-symbol">Shop</span><span class="card-type">电商与数字商品</span></div>
-              <h4>Shopify / Gumroad / Printful</h4>
-              <p>覆盖实物独立站、数字资料售卖与按需打印（POD）模式，适合个人测试选品或分发原创数字内容。</p>
-              <div class="tags"><span class="tag">独立站</span><span class="tag">数字变现</span></div>
-              <a class="btn" href="https://gumroad.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="cloudflare web analytics google analytics search console seo 流量 统计">
-              <div class="card-top"><span class="tool-symbol">📊</span><span class="card-type">流量统计与 SEO</span></div>
-              <h4>GA4 / Cloudflare / Search Console</h4>
-              <p>追踪网站真实访问量、访客来源与搜索引擎收录表现，用客观数据指导内容更新与页面优化。</p>
-              <div class="tags"><span class="tag">访客统计</span><span class="tag">搜索引擎收录</span></div>
-              <a class="btn" href="https://search.google.com/search-console" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="substack beehiiv brevo 邮件 营销 电子报 newsletter">
-              <div class="card-top"><span class="tool-symbol">✉</span><span class="card-type">邮件订阅与营销</span></div>
-              <h4>Substack / Beehiiv / Brevo</h4>
-              <p>沉淀读者邮箱与发送电子报的工具，把一次性访客变成可长期触达的订阅用户，减少单平台流量波动。</p>
-              <div class="tags"><span class="tag">电子报</span><span class="tag">私域沉淀</span></div>
-              <a class="btn" href="https://beehiiv.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-          </div>
-        </section>
-
-        <!-- 8. 社媒运营与海外远程兼职 -->
-        <section class="category" id="creator-work" data-category="growth">
-          <div class="category-head">
-            <div class="category-icon" aria-hidden="true">🎥</div>
-            <div><h3>8. 社媒运营与海外远程兼职</h3><p>频道分析、音视频下载/录屏、自由职业接单与数据标注平台参考</p></div>
-          </div>
-          <div class="cards">
-            <article class="tool-card" data-search="vidiq buffer obs yt-dlp 社媒 运营 录屏 下载">
-              <div class="card-top"><span class="tool-symbol">▶</span><span class="card-type">社媒与素材工具</span></div>
-              <h4>vidIQ / OBS / yt-dlp</h4>
-              <p>协助内容创作者观察选题热度、录制屏幕画面与处理音视频素材，提升日常发布与整理效率。</p>
-              <div class="tags"><span class="tag">频道分析</span><span class="tag">录屏与素材</span></div>
-              <a class="btn" href="https://obsproject.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="fiverr upwork 自由职业 接单 远程 兼职">
-              <div class="card-top"><span class="tool-symbol">💼</span><span class="card-type">自由职业平台</span></div>
-              <h4>Fiverr / Upwork</h4>
-              <p>常见海外自由职业服务与远程项目平台，适合有设计、开发、翻译或专项技能的人拓展渠道。</p>
-              <div class="tags"><span class="tag">远程接单</span><span class="tag">技能变现</span></div>
-              <a class="btn" href="https://www.fiverr.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="dataannotation outlier prolific 远程 任务 数据 标注 调研">
-              <div class="card-top"><span class="tool-symbol">📝</span><span class="card-type">远程任务与调研</span></div>
-              <h4>DataAnnotation / Outlier / Prolific</h4>
-              <p>部分海外远程评估、文本标注或学术调研平台参考，准入审核较严，适合细心且英文读写尚可者了解。</p>
-              <div class="tags"><span class="tag">远程任务</span><span class="tag">审核较严</span></div>
-              <a class="btn" href="https://www.prolific.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-          </div>
-        </section>
-
-        <!-- 9. 效率办公、翻译与实用在线小工具 -->
-        <section class="category" id="office-tools" data-category="office">
-          <div class="category-head">
-            <div class="category-icon" aria-hidden="true">🧰</div>
-            <div><h3>9. 效率办公、翻译学习与实用在线小工具</h3><p>笔记知识库、白板表单、精准翻译与免安装格式转换/压缩小工具</p></div>
-          </div>
-          <div class="cards">
-            <article class="tool-card" data-search="notion obsidian tally miro 笔记 知识库 表单 白板">
-              <div class="card-top"><span class="tool-symbol">N</span><span class="card-type">笔记与协作</span></div>
-              <h4>Notion / Obsidian / Tally</h4>
-              <p>覆盖云端知识库、本地 Markdown 笔记与在线表单收集，帮一人公司把零散想法变成可复用资料。</p>
-              <div class="tags"><span class="tag">知识管理</span><span class="tag">在线表单</span></div>
-              <a class="btn" href="https://www.notion.so" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="deepl 沉浸式翻译 grammarly 翻译 润色 英语 学习">
-              <div class="card-top"><span class="tool-symbol">译</span><span class="card-type">翻译与语言辅助</span></div>
-              <h4>DeepL / 沉浸式翻译 / Grammarly</h4>
-              <p>适合外文网页双语对照阅读、邮件地道表达与英文语法检查，降低跨语言沟通与查资料阻力。</p>
-              <div class="tags"><span class="tag">双语对照</span><span class="tag">英文润色</span></div>
-              <a class="btn" href="https://www.deepl.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-            <article class="tool-card" data-search="tinypng ilovepdf convertio 压缩 pdf 格式 转换 小工具">
-              <div class="card-top"><span class="tool-symbol">⚡</span><span class="card-type">免安装小工具</span></div>
-              <h4>TinyPNG / iLovePDF / Convertio</h4>
-              <p>高频轻量在线小工具，用于图片瘦身压缩、PDF 合并拆分与常见文件格式转换，随用随走最省事。</p>
-              <div class="tags"><span class="tag">图片压缩</span><span class="tag">PDF 与格式</span></div>
-              <a class="btn" href="https://tinypng.com" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 ↗</a>
-            </article>
-          </div>
-        </section>
-
-        <div class="empty-state" id="emptyState">没有找到匹配的工具，试试其他关键词或切换分类。</div>
-      </div>
-    </section>
-
-    <section class="section tutorials" id="guides">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker">FIELD NOTES</p>
-            <h2>精选避坑教程</h2>
-            <p class="section-desc">从真实使用场景出发，先把关键问题弄明白，再决定是否需要付费。</p>
-          </div>
-        </div>
-        <div class="cards">
-          <article class="article-card">
-            <div class="article-visual"><span aria-hidden="true">🎙️</span></div>
-            <div class="article-content">
-              <span class="tag">AI 配音实战</span>
-              <h3>ElevenLabs 使用与避坑指南</h3>
-              <p>梳理配音额度、音色克隆、商用授权与订阅注意事项，适合刚接触海外配音或准备开通套餐的创作者参考。</p>
-              <a class="btn" href="elevenlabs-guide.html">阅读完整指南 ↗</a>
-            </div>
-          </article>
-          <article class="article-card">
-            <div class="article-visual"><span aria-hidden="true">🌐</span></div>
-            <div class="article-content">
-              <span class="tag">建站实战</span>
-              <h3>新手零成本搭建第一个个人网站</h3>
-              <p>从准备一个简单网页、创建代码仓库，到开启静态托管并绑定域名，拆解上线个人网站的基本步骤。</p>
-              <a class="btn" href="#">阅读教程 ↗</a>
-            </div>
-          </article>
-          <article class="article-card">
-            <div class="article-visual"><span aria-hidden="true">🔐</span></div>
-            <div class="article-content">
-              <span class="tag">账号与安全</span>
-              <h3>如何安全注册并维护海外 AI 账号</h3>
-              <p>遵守服务条款和所在地区规则，使用真实且一致的信息，配置恢复邮箱与双重验证，避免购买来路不明的账号。</p>
-              <a class="btn" href="#">阅读教程 ↗</a>
-            </div>
-          </article>
-        </div>
-        <div class="notice">温馨提示：工具可用性、价格、服务地区和平台规则可能变化。使用前请以服务商官网的最新说明为准；不要共享密码、验证码或购买来源不明的账号。</div>
       </div>
     </section>
   </main>
 
-  <!-- 工具提交与商务合作入口 -->
-  <section class="partner-cta-box" aria-label="Submit a Tool and Sponsorship">
-    <h3>🚀 工具提交与商务合作 / Submit a Tool &amp; Sponsorship</h3>
-    <p>
-      欢迎独立开发者与 AI 团队提交优质效率工具免费收录；如需首页精选置顶、快速审核或横幅展示合作，欢迎直接联系。<br>
-      Have a great AI or indie-founder tool? Submit it for free listing, or reach out for featured placement and sponsorship.
-    </p>
-    <div class="partner-cta-actions">
-      <a class="partner-btn partner-btn-submit" href="mailto:sonnyzhu07@gmail.com?subject=Submit%20a%20Tool%20%2F%20%E6%8F%90%E4%BA%A4%E6%96%B0%E5%B7%A5%E5%85%B7&body=Tool%20Name%20%2F%20%E5%B7%A5%E5%85%B7%E5%90%8D%E7%A7%B0%3A%0AWebsite%20URL%20%2F%20%E5%AE%98%E7%BD%91%E9%93%BE%E6%8E%A5%3A%0ACategory%20%2F%20%E6%89%80%E5%B1%9E%E5%88%86%E7%B1%BB%3A%0ABrief%20Description%20%2F%20%E4%B8%80%E5%8F%A5%E8%AF%9D%E4%BB%8B%E7%BB%8D%3A">
-        ➕ 提交新工具 / Submit a Tool
-      </a>
-      <a class="partner-btn partner-btn-sponsor" href="mailto:sonnyzhu07@gmail.com?subject=Sponsorship%20%26%20Featured%20Listing%20%2F%20%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C&body=Brand%20%2F%20%E5%93%81%E7%89%8C%E6%88%96%E5%B7%A5%E5%85%B7%E5%90%8D%E7%A7%B0%3A%0AWebsite%20URL%20%2F%20%E5%AE%98%E7%BD%91%E9%93%BE%E6%8E%A5%3A%0ACooperation%20Type%20(Featured%20%2F%20Fast-Track%20%2F%20Banner)%3A%0ABudget%20%26%20Duration%3A">
-        ⭐ 商务与置顶合作 / Sponsorship
-      </a>
-    </div>
-    <div class="partner-cta-mail">Direct Contact / 联系邮箱：sonnyzhu07@gmail.com</div>
-  </section>
-
   <footer>
     <div class="container footer-inner">
       <div>
-        <div class="footer-brand">全球 AI 与一人公司实用工具箱</div>
-        <p class="copyright">© <span id="year"></span> 全球 AI 与一人公司实用工具箱. 保留所有权利。</p>
+        <div class="footer-brand" data-i18n="brand_name">Global AI &amp; Solo Founder Toolbox</div>
+        <p class="copyright">© <span id="year"></span> <span data-i18n="copyright_text">Global AI &amp; Solo Founder Toolbox. All rights reserved.</span></p>
       </div>
-      <p class="disclosure"><strong>联盟披露声明 / Affiliate Disclosure：</strong>本站部分推荐链接可能包含推广返佣。当您通过这些链接注册或购买时，本站可能获得佣金，但不会增加您的额外费用。感谢您的支持，让本站能够持续更新实用内容。<br>
-      Some links on this site may be affiliate links. We may earn a commission if you sign up or make a purchase through them, at no additional cost to you. Thank you for supporting our work.</p>
+      <p class="disclosure" data-i18n-html="disclosure_html">
+        <strong>Affiliate Disclosure:</strong> Some links on this site are affiliate referral links. We may earn a commission if you sign up or make a purchase through them, at no additional cost to you. Thank you for supporting our work.
+      </p>
     </div>
   </footer>
 
-  <button class="back-top" id="backTop" aria-label="返回顶部" title="返回顶部">↑</button>
+  <button class="back-top" id="backTop" aria-label="Back to top" title="Back to top">↑</button>
 
   <script>
     (() => {
-      const searchInput = document.getElementById('toolSearch');
-      const filterButtons = [...document.querySelectorAll('.filter-btn')];
-      const categories = [...document.querySelectorAll('.category')];
-      const emptyState = document.getElementById('emptyState');
-      const menuToggle = document.getElementById('menuToggle');
-      const navLinks = document.getElementById('navLinks');
-      const backTop = document.getElementById('backTop');
-      let activeFilter = 'all';
+      // 完整保留原站 9 大分类（覆盖 18 领域）与全部 48 个工具的双语数据
+      const CATEGORIES = [
+        {
+          id: "ai-tools",
+          filter: "ai",
+          en: { title: "1. AI Efficiency & Content Assistants", desc: "Reasoning, deep search, long-form editing, voiceover, and knowledge bases" },
+          zh: { title: "1. AI 效率与创作助手", desc: "对话推理、深度搜索、长文润色、配音与知识库整理" },
+          tools: [
+            {
+              domain: "elevenlabs.io", fallback: "11",
+              url: "https://try.elevenlabs.io/abxe2czjlsg2", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "ElevenLabs", type: "AI Voice · Editor's Pick", desc: "Top choice for overseas short videos and podcasts with natural voice cloning; free tier to test, paid tiers unlock commercial rights.", tags: ["Editor's Pick", "Solo Founder Essential"], cta: "Visit Site ↗" },
+              zh: { name: "ElevenLabs", type: "AI 语音合成 · 站长实测首选", desc: "海外短视频与播客配音首选，支持中文克隆音色转地道英语；免费版可试用，付费版解锁商用无版权风险。", tags: ["站长实测首选", "一人公司刚需"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "chatgpt.com", fallback: "G",
+              url: "https://chatgpt.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "ChatGPT", type: "AI Assistant", desc: "All-in-one workspace for brainstorming, research synthesis, first drafts, and daily coding assistance.", tags: ["All-Rounder", "Productivity"], cta: "Visit Site ↗" },
+              zh: { name: "ChatGPT", type: "AI 助手", desc: "适合头脑风暴、资料整理、文案初稿与代码辅助，一个入口处理多种日常任务。", tags: ["全能对话", "效率提升"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "claude.ai", fallback: "C",
+              url: "https://claude.ai", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Claude", type: "AI Assistant", desc: "Excels at long-context reading, structured analysis, and natural writing polish for documents and code.", tags: ["Editorial Polish", "Deep Reading"], cta: "Visit Site ↗" },
+              zh: { name: "Claude", type: "AI 助手", desc: "擅长长文本阅读、结构化分析和自然表达，适合处理文档、梳理思路与内容润色。", tags: ["内容编辑", "深度阅读"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "gemini.google.com", fallback: "✦",
+              url: "https://gemini.google.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Google Gemini", type: "AI Assistant", desc: "Long-context reasoning, multimodal image/video understanding, and coding collaboration for rapid research and web building.", tags: ["Multimodal", "Site Building"], cta: "Visit Site ↗" },
+              zh: { name: "Google Gemini", type: "AI 助手", desc: "支持长上下文对话、多模态识图与代码协作，适合日常查询、资料整理与高效建站辅助。", tags: ["多模态", "建站辅助"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "perplexity.ai", fallback: "P",
+              url: "https://www.perplexity.ai", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Perplexity / Felo / Poe", type: "AI Search & Aggregator", desc: "Real-time cited AI answer engines and multi-model aggregators for fast market research and cross-language fact-checking.", tags: ["Live Citations", "Market Research"], cta: "Visit Site ↗" },
+              zh: { name: "Perplexity / Felo / Poe", type: "AI 搜索与聚合", desc: "带实时信源引用的 AI 搜索与跨境多语言聚合入口，适合快速查资料、做市场调研与对比模型效果。", tags: ["实时搜索", "资料调研"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "notebooklm.google.com", fallback: "NL",
+              url: "https://notebooklm.google.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "NotebookLM", type: "AI Knowledge Base", desc: "Google's free AI research notebook—upload PDFs, links, or audio/video to summarize, query, and generate audio overviews.", tags: ["Free Utility", "Doc Synthesis"], cta: "Visit Site ↗" },
+              zh: { name: "NotebookLM", type: "AI 知识库", desc: "Google 推出的免费 AI 资料整理工具，上传 PDF、网页或音视频即可总结问答并生成播客。", tags: ["免费实用", "资料归档"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "jasper.ai", fallback: "JA",
+              url: "https://www.jasper.ai", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Jasper AI / Copy.ai", type: "AI Marketing Copy", desc: "Marketing-focused AI copywriting and content workflow platforms for drafting ad copy, landing pages, and campaigns.", tags: ["Marketing Copy", "Content Ops"], cta: "Visit Site ↗" },
+              zh: { name: "Jasper AI / Copy.ai", type: "AI 营销写作", desc: "面向营销文案、社媒推广与内容工作流的 AI 写作工具，适合批量起草广告与推广文案。", tags: ["营销文案", "内容生产"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "gamma.app", fallback: "Gm",
+              url: "https://gamma.app", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Gamma", type: "AI Presentations", desc: "Turn a prompt or outline into clean slide decks, docs, and single-page showcases without manual layout formatting.", tags: ["Fast Decks", "Visual Layout"], cta: "Visit Site ↗" },
+              zh: { name: "Gamma", type: "AI 演示排版", desc: "输入主题或大纲即可快速生成结构清晰的演示文稿、文档与单页展示，省去手动排版时间。", tags: ["快速汇报", "可视化排版"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "deepseek.com", fallback: "DS",
+              url: "https://chat.deepseek.com", rel: "noopener noreferrer",
+              en: { name: "DeepSeek / Qwen", type: "Reasoning LLMs", desc: "High-efficiency open-weight and reasoning models excelling at complex logic, coding, and bilingual EN/ZH workflows.", tags: ["Deep Reasoning", "Cost-Effective"], cta: "Visit Site ↗" },
+              zh: { name: "DeepSeek / Qwen", type: "前沿推理大模型", desc: "高性价比与开源推理主力模型，擅长复杂逻辑推理、代码编写与中英跨境内容处理。", tags: ["深度推理", "高性价比"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "manus.im", fallback: "AG",
+              url: "https://manus.im", rel: "noopener noreferrer",
+              en: { name: "Manus / Genspark (AI Agents)", type: "Autonomous Agents", desc: "Autonomous execution agents (including Manus, Genspark, Operator, Computer Use, Browser Use & OpenClaw) for browser research and tasks.", tags: ["AI Agent", "End-to-End"], cta: "Visit Site ↗" },
+              zh: { name: "Manus / Genspark（AI Agent）", type: "第四层 · 自主智能体", desc: "第四层自主执行管家（含 Manus、Genspark、OpenAI Operator、Claude Computer Use 及开源 Browser Use / OpenClaw），自动操作浏览器调研与执行任务。", tags: ["AI Agent", "全自动闭环"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "comfy.org", fallback: "WF",
+              url: "https://www.comfy.org", rel: "noopener noreferrer",
+              en: { name: "ComfyUI / Dify / Coze", type: "Node Workflows & Agents", desc: "Visual node pipelines: ComfyUI for high-precision batch image/video generation; Dify and Coze for no-code AI agent apps.", tags: ["Node Pipelines", "Agent Builder"], cta: "Visit Site ↗" },
+              zh: { name: "ComfyUI / Dify / Coze", type: "节点工作流与智能体搭建", desc: "可视化节点式编排工具：ComfyUI 主攻高精度 AI 图像与视频批量流水线，Dify 与 Coze 用于零代码搭建专属智能体。", tags: ["可视化节点", "智能体搭建"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "fliki.ai", fallback: "FL",
+              url: "https://fliki.ai?via=sonny", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Fliki", type: "AI Video & Voice", desc: "Multilingual natural voiceovers and script-to-video creation for quick faceless shorts, explainers, and localized clips.", tags: ["Script-to-Video", "Multilingual"], cta: "Visit Site ↗" },
+              zh: { name: "Fliki", type: "AI 视频与配音", desc: "多语种自然人声配音与图文/脚本转视频工具，适合快速制作短视频、口播与多语言视频素材。", tags: ["图文转视频", "多语种配音"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "chatbase.co", fallback: "CB",
+              url: "https://link.chatbase.co/sonny-zhu", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Chatbase", type: "AI Support Chatbot", desc: "Upload docs, FAQs, or website URLs to train a custom AI Q&A and customer support widget for independent websites.", tags: ["Knowledge RAG", "Site Widget"], cta: "Visit Site ↗" },
+              zh: { name: "Chatbase", type: "AI 知识库客服", desc: "上传文档、FAQ 或网址即可快速训练专属 AI 问答与网站客服机器人，适合独立站与产品答疑。", tags: ["知识库问答", "网站客服"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "rytr.me", fallback: "RY",
+              url: "https://rytr.me?via=sonny-zhu", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Rytr", type: "AI Copywriting", desc: "Lightweight template-rich AI writing assistant for drafting marketing copy, emails, social posts, and outlines fast.", tags: ["Fast Drafts", "Marketing Copy"], cta: "Visit Site ↗" },
+              zh: { name: "Rytr", type: "AI 文案写作", desc: "模板丰富、上手轻量的 AI 写作工具，适合快速起草营销短文、邮件、社媒文案与基础草稿。", tags: ["快速起草", "营销文案"], cta: "前往官网 ↗" }
+            }
+          ]
+        },
+        {
+          id: "media-ai",
+          filter: "media",
+          en: { title: "2. AI Video, Image, Audio & Design Assets", desc: "Short-form video, AI avatars, music generation, graphic design, and royalty-free media" },
+          zh: { title: "2. AI 视频、图像、音频与设计素材", desc: "短视频创作、数字人口播、音乐生成、平面设计与免版权素材" },
+          tools: [
+            {
+              domain: "heygen.com", fallback: "HG",
+              url: "https://www.heygen.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "HeyGen", type: "AI Avatars", desc: "Leading AI talking-avatar and lip-sync video translation tool for global product demos and localized short videos.", tags: ["AI Avatars", "Video Localization"], cta: "Visit Site ↗" },
+              zh: { name: "HeyGen", type: "AI 数字人", desc: "热门 AI 数字人口播与多语言视频翻译工具，适合海外短视频、产品介绍与本地化传播。", tags: ["数字人", "视频出海"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "midjourney.com", fallback: "MJ",
+              url: "https://www.midjourney.com", rel: "noopener noreferrer",
+              en: { name: "Midjourney / FLUX.1 / Sora / Veo", type: "Image & Video Gen", desc: "Flagship image models (Midjourney, FLUX.1) and top video generators (Sora, Veo, Kling, Hailuo, Luma, Runway) for visual production.", tags: ["Flagship Visuals", "Video Assets"], cta: "Visit Site ↗" },
+              zh: { name: "Midjourney / FLUX.1 / Sora / Veo", type: "AI 图像与视频生成", desc: "覆盖顶尖生图（Midjourney、FLUX.1）与一线视频模型（Sora、Veo、可灵、海螺 AI、Luma、Runway），满足跨境视觉创作。", tags: ["旗舰视觉", "短视频素材"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "suno.com", fallback: "SN",
+              url: "https://suno.com", rel: "noopener noreferrer",
+              en: { name: "Suno / Udio / Descript", type: "AI Music & Editing", desc: "Generate original commercial background tracks and vocals from prompts (Suno, Udio), paired with text-based editing in Descript.", tags: ["Original Audio", "Fast Editing"], cta: "Visit Site ↗" },
+              zh: { name: "Suno / Udio / Descript", type: "AI 音乐与智能剪辑", desc: "输入提示词即可生成商用级原创背景音乐与人声歌曲（Suno、Udio），搭配 Descript 与 CapCut 文本化快速剪辑。", tags: ["原创配乐", "效率剪辑"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "canva.com", fallback: "Cv",
+              url: "https://www.canva.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Canva / Figma / Photopea", type: "Online Design", desc: "Browser-based thumbnails, posters, UI prototypes, and PSD-compatible photo editing without heavy desktop installs.", tags: ["Thumbnails", "Browser Editing"], cta: "Visit Site ↗" },
+              zh: { name: "Canva / Figma / Photopea", type: "在线设计", desc: "日常封面、海报、界面原型与免安装修图工具，无需重型软件即可完成常见视觉设计。", tags: ["封面设计", "网页修图"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "unsplash.com", fallback: "Un",
+              url: "https://unsplash.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Unsplash / Pexels / Pixabay", type: "Stock Media", desc: "High-resolution free photos and B-roll video libraries for blog posts, landing pages, and social content.", tags: ["HD Media", "Free Stock"], cta: "Visit Site ↗" },
+              zh: { name: "Unsplash / Pexels / Pixabay", type: "无版权图库", desc: "常用的高清免费图片与视频素材库，适合搭配文章、落地页或社媒内容使用（请留意各站授权说明）。", tags: ["高清素材", "免费图库"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "lucide.dev", fallback: "Lu",
+              url: "https://lucide.dev", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Lucide / Heroicons / unDraw", type: "Icons & Vectors", desc: "Clean open-source SVG icons and customizable vector illustrations to keep websites, directories, and docs crisp.", tags: ["Web Icons", "Vector SVG"], cta: "Visit Site ↗" },
+              zh: { name: "Lucide / Heroicons / unDraw", type: "图标与插画", desc: "简洁的网页图标与矢量插画资源，适合个人网站、导航页与文档配图，保持界面清爽统一。", tags: ["网页图标", "矢量插画"], cta: "前往官网 ↗" }
+            }
+          ]
+        },
+        {
+          id: "dev-ai",
+          filter: "dev",
+          en: { title: "3. AI Coding, Local Deployment & Open Models", desc: "AI code editors, frontend generators, open weights, local inference, and unified APIs" },
+          zh: { title: "3. AI 编程、本地部署与开源模型", desc: "AI 编辑器、前端生成、开源权重模型、本地运行与多模型接口" },
+          tools: [
+            {
+              domain: "cursor.com", fallback: "IDE",
+              url: "https://www.cursor.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Cursor / Windsurf / Claude Code", type: "AI Coding", desc: "Leading AI-native code editors and CLI coding agents for natural-language refactoring, scripting, and debugging.", tags: ["Fast Coding", "Indie Dev"], cta: "Visit Site ↗" },
+              zh: { name: "Cursor / Windsurf / Claude Code", type: "AI 编程", desc: "主流 AI 代码编辑器与命令行编程助手，支持自然语言改代码、写脚本与排查网页问题。", tags: ["效率写码", "独立开发"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "v0.dev", fallback: "v0",
+              url: "https://v0.dev", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "v0.dev / Bolt.new", type: "Frontend Generators", desc: "Generate responsive UI components and full web prototypes directly from prompts to validate ideas fast.", tags: ["Rapid Prototype", "UI Generation"], cta: "Visit Site ↗" },
+              zh: { name: "v0.dev / Bolt.new", type: "前端快速生成", desc: "通过描述界面需求快速生成网页与原型代码，适合快速验证产品想法或制作单页工具。", tags: ["快速原型", "前端生成"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "ollama.com", fallback: "OL",
+              url: "https://ollama.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Hugging Face / Ollama / ComfyUI", type: "Open Source & Local", desc: "Open model hub, local LLM runner, and node-based visual pipelines for builders running custom local compute.", tags: ["Open Ecosystem", "Local Run"], cta: "Visit Site ↗" },
+              zh: { name: "Hugging Face / Ollama / ComfyUI", type: "开源与本地部署", desc: "开源模型社区、本地大模型运行工具与节点式视觉工作流，适合喜欢折腾本地算力与自定义流程的玩家。", tags: ["开源生态", "本地运行"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "openrouter.ai", fallback: "OR",
+              url: "https://openrouter.ai", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "OpenRouter / Groq", type: "Model API Routing", desc: "Unified LLM API gateway and ultra-fast inference endpoints to switch models on demand and control token costs.", tags: ["API Gateway", "Developers"], cta: "Visit Site ↗" },
+              zh: { name: "OpenRouter / Groq", type: "模型接口聚合", desc: "统一的模型接口路由与高速推理服务，方便开发者按需切换不同模型、控制调用成本。", tags: ["API 聚合", "开发者"], cta: "前往官网 ↗" }
+            }
+          ]
+        },
+        {
+          id: "build-tools",
+          filter: "build",
+          en: { title: "4. Sites, Domains, Hosting, VPS & Automation", desc: "Static hosting, visual builders, domain registrars, cloud VPS, and workflow orchestration" },
+          zh: { title: "4. 建站、域名、主机、云服务器与自动化", desc: "静态托管、可视化建站、域名注册、VPS 云主机与工作流串联" },
+          tools: [
+            {
+              domain: "pages.github.com", fallback: "GH",
+              url: "https://pages.github.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "GitHub Pages / Cloudflare", type: "Hosting & CDN", desc: "Free static site hosting with global DNS/CDN acceleration—ideal for directories, portfolios, and lean landing pages.", tags: ["Zero-Cost Start", "Global CDN"], cta: "Setup Guide ↗" },
+              zh: { name: "GitHub Pages / Cloudflare", type: "托管与 CDN", desc: "静态网站免费托管与全球 DNS/CDN 加速基建，适合个人导航站、作品集与轻量页面起步。", tags: ["低成本起步", "CDN 加速"], cta: "查看搭建教程 ↗" }
+            },
+            {
+              domain: "webflow.com", fallback: "WF",
+              url: "https://webflow.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Webflow / Framer", type: "Visual Builders", desc: "Modern visual web design and landing-page platforms for polished responsive layouts and brand sites.", tags: ["No-Code Web", "Landing Pages"], cta: "Visit Site ↗" },
+              zh: { name: "Webflow / Framer", type: "可视化建站", desc: "现代可视化网站与落地页设计平台，适合追求设计质感、响应式排版与独立品牌官网的用户。", tags: ["无代码建站", "落地页"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "namecheap.com", fallback: "NC",
+              url: "https://www.namecheap.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Namecheap Domains", type: "Domain Registrar", desc: "Memorable custom domains with free WHOIS privacy protection and PayPal checkout; check renewal rates before buying.", tags: ["Domains", "PayPal Ready"], cta: "Explore Domains ↗" },
+              zh: { name: "Namecheap 独立域名", type: "域名服务", desc: "拥有便于记忆的专属网址，建立个人品牌入口；购买前留意续费价格与域名隐私保护。", tags: ["域名注册", "支持 PayPal"], cta: "查看选购建议 ↗" }
+            },
+            {
+              domain: "hostinger.com", fallback: "H",
+              url: "https://www.hostinger.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Hostinger / Cloudways", type: "Web Hosting", desc: "Beginner-friendly shared and managed cloud hosting for blogs, content sites, and lean indie businesses.", tags: ["Web Hosting", "PayPal Ready"], cta: "Visit Site ↗" },
+              zh: { name: "Hostinger / Cloudways", type: "网站主机", desc: "适合个人博客、内容站与轻量业务起步的海外主机与托管云方案，上手门槛相对友好。", tags: ["建站主机", "支持 PayPal"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "vultr.com", fallback: "VPS",
+              url: "https://www.vultr.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Vultr / DigitalOcean", type: "Cloud VPS", desc: "Hourly-billed cloud virtual servers for deploying backend APIs, self-hosted apps, and sandbox environments.", tags: ["Pay-As-You-Go", "Cloud Server"], cta: "Visit Site ↗" },
+              zh: { name: "Vultr / DigitalOcean", type: "云服务器", desc: "常见的按量计费海外云服务器（VPS），适合部署后端服务、自建应用或实验环境。", tags: ["按量计费", "服务器部署"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "make.com", fallback: "MK",
+              url: "https://www.make.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Make / n8n / Zapier", type: "Workflow Automation", desc: "Connect RSS feeds, forms, spreadsheets, AI models, and email alerts into automated pipelines without repetitive manual work.", tags: ["No-Code Auto", "Cloud & OSS"], cta: "Explore Automation ↗" },
+              zh: { name: "Make / n8n / Zapier", type: "工作流自动化", desc: "把表单收集、消息提醒、表格同步与 AI 处理串联起来，减少重复手动操作，先跑通一个小流程。", tags: ["无代码自动化", "开源与云端"], cta: "查看工具指南 ↗" }
+            }
+          ]
+        },
+        {
+          id: "network-tools",
+          filter: "network",
+          en: { title: "5. Network Clients, Privacy & Account Security", desc: "Lightweight clients, encrypted suites, password managers, 2FA, and leak checks" },
+          zh: { title: "5. 网络代理、隐私与账号安全", desc: "客户端选型、加密套件、密码管理、双重验证与基础网络检查" },
+          tools: [
+            {
+              domain: "github.com", fallback: "SB",
+              url: "https://github.com/SagerNet/sing-box", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Lightweight Proxy Clients (sing-box)", type: "Client Comparison", desc: "Evaluate memory footprint, OS compatibility, and active maintenance to pick a clean client for older or daily machines.", tags: ["Low Overhead", "Open Source"], cta: "View Repo ↗" },
+              zh: { name: "轻量代理客户端对比", type: "客户端选择", desc: "从内存占用、系统兼容性、更新维护和配置难度几个维度，判断哪类客户端更适合自己的设备。", tags: ["老旧电脑", "新手入门"], cta: "查看对比教程 ↗" }
+            },
+            {
+              domain: "proton.me", fallback: "Pr",
+              url: "https://proton.me", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Proton (Mail / VPN / Pass)", type: "Privacy Suite", desc: "Swiss privacy ecosystem combining encrypted email, VPN, and password vault for clean global account registration.", tags: ["Privacy First", "PayPal Ready"], cta: "Visit Site ↗" },
+              zh: { name: "Proton（Mail / VPN / Pass）", type: "隐私与安全", desc: "瑞士隐私安全套件（加密邮箱、VPN 与密码/云端保护），适合搭建独立海外账号体系。", tags: ["隐私安全", "支持 PayPal"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "surfshark.com", fallback: "SS",
+              url: "https://surfshark.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Surfshark / NordVPN", type: "Network Security", desc: "Mainstream multi-device encrypted network services supporting standard online payments and global server regions.", tags: ["Multi-Device", "PayPal Ready"], cta: "Visit Site ↗" },
+              zh: { name: "Surfshark / NordVPN", type: "网络安全", desc: "主流海外网络隐私与安全服务，支持多设备与常规线上支付，适合对比带宽、地区与套餐规则。", tags: ["多端防护", "支持 PayPal"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "bitwarden.com", fallback: "BW",
+              url: "https://bitwarden.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Bitwarden / 1Password", type: "Password Vault", desc: "Cross-platform password and 2FA authenticator managers to eliminate weak or reused credentials across services.", tags: ["Password Vault", "2FA Security"], cta: "Visit Site ↗" },
+              zh: { name: "Bitwarden / 1Password", type: "密码管理", desc: "管理多平台复杂密码与 2FA 密钥的工具，降低弱密码和重复密码带来的账号被盗风险。", tags: ["密码保险箱", "账号安全"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "proton.me", fallback: "@",
+              url: "https://proton.me/mail", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Global Email & Account Prep", type: "Account Hygiene", desc: "Checklist for choosing durable email providers, backup recovery methods, and 2FA before registering SaaS accounts.", tags: ["Account Ops", "Best Practices"], cta: "View Checklist ↗" },
+              zh: { name: "海外邮箱与账号准备", type: "账号准备", desc: "了解邮箱选择、恢复方式、双重验证和资料一致性，建立可长期维护的账号基础。", tags: ["账号管理", "安全意识"], cta: "查看准备清单 ↗" }
+            },
+            {
+              domain: "ipleak.net", fallback: "IP",
+              url: "https://ipleak.net", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Network & DNS Leak Diagnostics", type: "Security Check", desc: "Verify IP, DNS, and WebRTC exposure before logging into sensitive financial or developer dashboards.", tags: ["Leak Test", "Diagnostics"], cta: "Run Check ↗" },
+              zh: { name: "网络与隐私基础检查", type: "基础安全检查", desc: "认识 HTTPS、DNS、IP 与泄露检测，养成先核查网络状态再登录重要账号的习惯。", tags: ["隐私保护", "基础配置"], cta: "查看安全指南 ↗" }
+            }
+          ]
+        },
+        {
+          id: "finance-tools",
+          filter: "finance",
+          en: { title: "6. Cross-Border Payouts, FinTech & Global eSIMs", desc: "Multi-currency accounts, digital checkout, and international SIM/eSIM options" },
+          zh: { title: "6. 跨境收款、金融与全球通讯号卡", desc: "多币种账户、独立站收单、虚拟卡参考与海外实体/eSIM 号卡" },
+          tools: [
+            {
+              domain: "paypal.com", fallback: "PP",
+              url: "https://www.paypal.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "PayPal / Wise / Payoneer", type: "Global Payouts", desc: "Standard channels for SaaS subscriptions, affiliate payouts, and multi-currency FX—review KYC and fee schedules first.", tags: ["Multi-Currency", "Affiliate Payouts"], cta: "Visit Site ↗" },
+              zh: { name: "PayPal / Wise / Payoneer", type: "跨境账户与收款", desc: "海外订阅支付、联盟佣金接收与多币种换汇常用渠道，使用前需留意实名认证、费率与地区规则。", tags: ["多币种", "佣金收款"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "lemonsqueezy.com", fallback: "LS",
+              url: "https://www.lemonsqueezy.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Stripe / Lemon Squeezy", type: "Digital Checkout", desc: "Merchant-of-record and payment infrastructure for selling SaaS, ebooks, templates, and software licenses globally.", tags: ["Digital Goods", "Global Tax"], cta: "Visit Site ↗" },
+              zh: { name: "Stripe / Lemon Squeezy", type: "在线收单与售卖", desc: "面向独立站、SaaS 与数字商品（电子书、模板、工具授权）的在线支付与税务处理方案。", tags: ["数字商品", "在线收单"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "giffgaff.com", fallback: "SIM",
+              url: "https://www.giffgaff.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Club Sim / giffgaff / Airalo", type: "Global SIM & eSIM", desc: "Physical international SIMs and travel eSIMs—compare top-up validity rules, roaming rates, and SMS reliability.", tags: ["Number Retention", "Travel eSIM"], cta: "Explore Plans ↗" },
+              zh: { name: "Club Sim / giffgaff / Airalo", type: "海外号卡与 eSIM", desc: "常见海外实体卡与旅行 eSIM 方案参考，关注保号周期、漫游资费与短信接收稳定性，避免盲目囤卡。", tags: ["号卡保号", "eSIM 漫游"], cta: "了解方案 ↗" }
+            }
+          ]
+        },
+        {
+          id: "growth-tools",
+          filter: "growth",
+          en: { title: "7. E-Commerce, SEO Analytics & Email Newsletters", desc: "Digital storefronts, visitor analytics, search indexing, and audience retention" },
+          zh: { title: "7. 跨境电商、SEO 统计与邮件营销", desc: "独立站卖货、数字产品分发、访客流量统计、搜索引擎收录与邮件订阅" },
+          tools: [
+            {
+              domain: "gumroad.com", fallback: "GR",
+              url: "https://gumroad.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Shopify / Gumroad / Printful", type: "Storefronts & POD", desc: "Sell digital downloads, physical goods, or print-on-demand products with minimal upfront inventory overhead.", tags: ["Digital Sales", "Storefront"], cta: "Visit Site ↗" },
+              zh: { name: "Shopify / Gumroad / Printful", type: "电商与数字商品", desc: "覆盖实物独立站、数字资料售卖与按需打印（POD）模式，适合个人测试选品或分发原创数字内容。", tags: ["独立站", "数字变现"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "google.com", fallback: "GSC",
+              url: "https://search.google.com/search-console", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "GA4 / Cloudflare / Search Console", type: "Analytics & SEO", desc: "Track real traffic sources, search impressions, and indexing health to guide content updates with hard data.", tags: ["Web Analytics", "Search Indexing"], cta: "Visit Site ↗" },
+              zh: { name: "GA4 / Cloudflare / Search Console", type: "流量统计与 SEO", desc: "追踪网站真实访问量、访客来源与搜索引擎收录表现，用客观数据指导内容更新与页面优化。", tags: ["访客统计", "搜索引擎收录"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "beehiiv.com", fallback: "BH",
+              url: "https://beehiiv.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Substack / Beehiiv / Brevo", type: "Newsletters & Email", desc: "Build an owned subscriber list and send automated email digests so traffic isn't dependent on single algorithms.", tags: ["Newsletter", "Owned Audience"], cta: "Visit Site ↗" },
+              zh: { name: "Substack / Beehiiv / Brevo", type: "邮件订阅与营销", desc: "沉淀读者邮箱与发送电子报的工具，把一次性访客变成可长期触达的订阅用户，减少单平台流量波动。", tags: ["电子报", "私域沉淀"], cta: "前往官网 ↗" }
+            }
+          ]
+        },
+        {
+          id: "creator-work",
+          filter: "growth",
+          en: { title: "8. Creator Ops & Remote Freelance Platforms", desc: "Channel analytics, screen recording, freelance marketplaces, and remote evaluation tasks" },
+          zh: { title: "8. 社媒运营与海外远程兼职", desc: "频道分析、音视频下载/录屏、自由职业接单与数据标注平台参考" },
+          tools: [
+            {
+              domain: "obsproject.com", fallback: "OBS",
+              url: "https://obsproject.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "vidIQ / OBS / yt-dlp", type: "Creator Tooling", desc: "Research video topics, record crisp screen tutorials, and manage media assets efficiently for creator channels.", tags: ["Channel SEO", "Screen Capture"], cta: "Visit Site ↗" },
+              zh: { name: "vidIQ / OBS / yt-dlp", type: "社媒与素材工具", desc: "协助内容创作者观察选题热度、录制屏幕画面与处理音视频素材，提升日常发布与整理效率。", tags: ["频道分析", "录屏与素材"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "fiverr.com", fallback: "Fv",
+              url: "https://www.fiverr.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Fiverr / Upwork", type: "Freelance Marketplaces", desc: "Global freelance marketplaces for offering design, web development, translation, and AI workflow services.", tags: ["Remote Gigs", "Skill Monetization"], cta: "Visit Site ↗" },
+              zh: { name: "Fiverr / Upwork", type: "自由职业平台", desc: "常见海外自由职业服务与远程项目平台，适合有设计、开发、翻译或专项技能的人拓展渠道。", tags: ["远程接单", "技能变现"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "prolific.com", fallback: "Pr",
+              url: "https://www.prolific.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "DataAnnotation / Outlier / Prolific", type: "Remote Tasks & Studies", desc: "Vetted AI evaluation, annotation, and academic survey platforms—strict onboarding, suited for detail-oriented English readers.", tags: ["Remote Tasks", "Vetted Entry"], cta: "Visit Site ↗" },
+              zh: { name: "DataAnnotation / Outlier / Prolific", type: "远程任务与调研", desc: "部分海外远程评估、文本标注或学术调研平台参考，准入审核较严，适合细心且英文读写尚可者了解。", tags: ["远程任务", "审核较严"], cta: "前往官网 ↗" }
+            }
+          ]
+        },
+        {
+          id: "office-tools",
+          filter: "office",
+          en: { title: "9. Docs, Translation & Lightweight Web Utilities", desc: "Knowledge bases, forms, bilingual translation, and zero-install file converters" },
+          zh: { title: "9. 效率办公、翻译学习与实用在线小工具", desc: "笔记知识库、白板表单、精准翻译与免安装格式转换/压缩小工具" },
+          tools: [
+            {
+              domain: "notion.so", fallback: "N",
+              url: "https://www.notion.so", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Notion / Obsidian / Tally", type: "Docs & Forms", desc: "Cloud workspaces, local Markdown vaults, and clean embeddable forms to turn scattered notes into reusable SOPs.", tags: ["Knowledge Base", "Online Forms"], cta: "Visit Site ↗" },
+              zh: { name: "Notion / Obsidian / Tally", type: "笔记与协作", desc: "覆盖云端知识库、本地 Markdown 笔记与在线表单收集，帮一人公司把零散想法变成可复用资料。", tags: ["知识管理", "在线表单"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "deepl.com", fallback: "DL",
+              url: "https://www.deepl.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "DeepL / Immersive Translate / Grammarly", type: "Translation & Polish", desc: "Side-by-side bilingual webpage translation, natural English email phrasing, and real-time grammar verification.", tags: ["Bilingual Read", "English Polish"], cta: "Visit Site ↗" },
+              zh: { name: "DeepL / 沉浸式翻译 / Grammarly", type: "翻译与语言辅助", desc: "适合外文网页双语对照阅读、邮件地道表达与英文语法检查，降低跨语言沟通与查资料阻力。", tags: ["双语对照", "英文润色"], cta: "前往官网 ↗" }
+            },
+            {
+              domain: "tinypng.com", fallback: "TP",
+              url: "https://tinypng.com", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "TinyPNG / iLovePDF / Convertio", type: "Zero-Install Utilities", desc: "Fast browser tools for lossless image compression, PDF merging/splitting, and instant file format conversion.", tags: ["Image Compress", "PDF & Formats"], cta: "Visit Site ↗" },
+              zh: { name: "TinyPNG / iLovePDF / Convertio", type: "免安装小工具", desc: "高频轻量在线小工具，用于图片瘦身压缩、PDF 合并拆分与常见文件格式转换，随用随走最省事。", tags: ["图片压缩", "PDF 与格式"], cta: "前往官网 ↗" }
+            }
+          ]
+        }
+      ];
 
-      function filterTools() {
-        const query = searchInput.value.trim().toLocaleLowerCase();
-        let visibleCount = 0;
-        categories.forEach(category => {
-          const categoryMatches = activeFilter === 'all' || category.dataset.category === activeFilter;
-          let categoryVisible = false;
-          category.querySelectorAll('.tool-card').forEach(card => {
-            const matchesText = !query || (card.innerText + ' ' + (card.dataset.search || '')).toLocaleLowerCase().includes(query);
-            const visible = categoryMatches && matchesText;
-            card.hidden = !visible;
-            if (visible) { visibleCount++; categoryVisible = true; }
-          });
-          category.hidden = !categoryVisible;
-        });
-        emptyState.style.display = visibleCount ? 'none' : 'block';
+      const UI_TEXT = {
+        en: {
+          brand_name: "Global AI & Solo Founder Toolbox",
+          nav_ai: "AI Efficiency",
+          nav_media: "Video & Audio",
+          nav_dev: "AI Coding",
+          nav_build: "Site & Automation",
+          nav_network: "Network & Security",
+          nav_finance: "Cross-Border Pay",
+          nav_guides: "Field Notes",
+          nav_eleven: "ElevenLabs Guide",
+          hero_eyebrow: "SOLO FOUNDER · AI WORKFLOWS · GLOBAL TOOLS",
+          hero_h1: 'Skip the Trial &amp; Error: <span class="gradient-text">High-ROI AI</span>, Indie Site &amp; Monetization Tools',
+          hero_lead: "Built for solo founders and creators across 18 practical digital domains—from AI voice, video, coding, and no-code automation to global payouts, eSIMs, and lightweight web utilities.",
+          hero_cta_all: "Explore All 48 Tools ↓",
+          hero_cta_eleven: "ElevenLabs Setup & Deal ↗",
+          hero_cta_guides: "Field Notes ↓",
+          showcase_kicker: "FEATURED WORKFLOW PICKS",
+          s1_tag: "AI VOICE & DUBBING · EDITOR'S PICK",
+          s1_desc: "Studio-grade voice synthesis and multilingual cloning for faceless videos and podcasts. Free tier to test; paid tiers unlock commercial licensing.",
+          s1_meta: "Verified in daily creator workflow",
+          s2_tag: "SCRIPT TO VIDEO · FAST",
+          s2_desc: "Turn scripts or blog posts into narrated short videos with AI voices, stock clips, and auto-captions in minutes—no timeline editing required.",
+          s2_meta: "Multilingual Shorts & Reels",
+          s3_tag: "AI KNOWLEDGE CHATBOT · EMBED",
+          s3_desc: "Upload docs, FAQs, or URLs to train a custom AI support and product-guide agent, then embed it on any website in minutes.",
+          s3_meta: "No-code website widget",
+          visit_site: "Visit Official Site ↗",
+          dir_kicker: "TOOLBOX · 18 DOMAINS · 48 CURATED TOOLS",
+          dir_title: "Practical Tools Directory",
+          dir_desc: "Search in English or Chinese, or filter by category. Outbound links include official sites and verified partner links at zero extra cost to you.",
+          search_ph: "Search tools, use cases, or keywords...",
+          f_all: "All (18 Domains)",
+          f_ai: "AI & Assistants",
+          f_media: "Video, Audio & Design",
+          f_dev: "AI Coding & Open Source",
+          f_build: "Sites & Automation",
+          f_network: "Network & Security",
+          f_finance: "Payouts & eSIMs",
+          f_growth: "Growth & Remote Work",
+          f_office: "Docs, Translation & Utils",
+          empty_state: "No matching tools found. Try another keyword or switch category.",
+          guides_title: "Practical Setup & Pitfall Guides",
+          guides_desc: "Real-world workflows and key checks before committing to paid subscriptions.",
+          g1_tag: "AI VOICE WORKFLOW",
+          g1_h: "ElevenLabs Setup, Licensing & Deal Guide",
+          g1_p: "Covers character quotas, voice cloning, commercial rights, and billing tips before upgrading to a paid plan.",
+          read_guide: "Read Full Guide ↗",
+          g2_tag: "INDIE WEB",
+          g2_h: "Launch Your First Static Site at Zero Cost",
+          g2_p: "Step-by-step path from a clean HTML page and GitHub repo to global CDN hosting and custom domain setup.",
+          explore_stack: "Explore Hosting Stack ↓",
+          g3_tag: "ACCOUNT HYGIENE",
+          g3_h: "Safely Register & Maintain Global AI Accounts",
+          g3_p: "Follow platform terms, keep profile details consistent, enable 2FA and recovery emails, and avoid gray-market accounts.",
+          explore_sec: "Explore Security Tools ↓",
+          notice_text: "Note: Tool availability, pricing, supported regions, and terms may change over time. Always verify current details on the official vendor website and never share passwords or 2FA codes.",
+          partner_h: "Submit a Tool & Sponsorship",
+          partner_p: "Indie makers and AI teams are welcome to submit high-utility tools for free listing. Reach out directly for featured placement, fast-track review, or banner sponsorship.",
+          partner_btn1: "+ Submit a Tool",
+          partner_btn2: "★ Featured & Sponsorship",
+          copyright_text: "Global AI & Solo Founder Toolbox. All rights reserved.",
+          disclosure_html: "<strong>Affiliate Disclosure:</strong> Some links on this site are affiliate referral links. We may earn a commission if you sign up or make a purchase through them, at no additional cost to you. Thank you for supporting our work."
+        },
+        zh: {
+          brand_name: "全球 AI 与一人公司实用工具箱",
+          nav_ai: "AI 效率",
+          nav_media: "视音与图像",
+          nav_dev: "AI 编程",
+          nav_build: "建站与自动化",
+          nav_network: "网络与安全",
+          nav_finance: "跨境收款",
+          nav_guides: "避坑指南",
+          nav_eleven: "ElevenLabs 指南",
+          hero_eyebrow: "SOLO FOUNDER · AI WORKFLOWS · GLOBAL TOOLS",
+          hero_h1: '少走弯路：精选高口碑 <span class="gradient-text">AI 创作</span>、独立建站与效率变现工具',
+          hero_lead: "兼顾一人公司高频变现刚需与全网 18 个实用数字领域。从 AI 助手、视音图像、代码开发、建站自动化到跨境收款、号卡通讯与在线小工具，帮你把时间花在真正出成果的地方。",
+          hero_cta_all: "浏览全部 48 款工具 ↓",
+          hero_cta_eleven: "ElevenLabs 避坑与优惠指南 ↗",
+          hero_cta_guides: "查看避坑指南 ↓",
+          showcase_kicker: "本周实战精选工作流",
+          s1_tag: "AI 语音合成 · 站长实测首选",
+          s1_desc: "海外短视频与播客配音首选，支持中文克隆音色转地道英语；免费版可试用，付费版解锁商用无版权风险。",
+          s1_meta: "已在日常内容工作流实测",
+          s2_tag: "图文脚本转视频 · 高效成片",
+          s2_desc: "多语种自然人声配音与图文/脚本转视频工具，不用剪辑时间线也能快速制作短视频、口播与多语言视频素材。",
+          s2_meta: "适合 Shorts / Reels 批量出片",
+          s3_tag: "AI 知识库客服 · 一键嵌入",
+          s3_desc: "上传文档、FAQ 或网址即可快速训练专属 AI 问答与网站客服机器人，适合独立站与产品答疑。",
+          s3_meta: "零代码网页悬浮窗部署",
+          visit_site: "前往官网 ↗",
+          dir_kicker: "TOOLBOX · 18 DOMAINS · 48 CURATED TOOLS",
+          dir_title: "实用工具导航",
+          dir_desc: "支持中英文关键词搜索与分类筛选；部分链接为官方入口或已开通的推广链接，不增加你的任何使用成本。",
+          search_ph: "搜索工具名称、用途或关键词…",
+          f_all: "全部 (18 领域)",
+          f_ai: "AI 效率与助手",
+          f_media: "视音图像与设计",
+          f_dev: "AI 编程与开源",
+          f_build: "建站与自动化",
+          f_network: "网络与账号安全",
+          f_finance: "跨境收款与号卡",
+          f_growth: "社媒运营与营销",
+          f_office: "办公翻译与小工具",
+          empty_state: "没有找到匹配的工具，试试其他关键词或切换分类。",
+          guides_title: "精选避坑教程",
+          guides_desc: "从真实使用场景出发，先把关键问题弄明白，再决定是否需要付费。",
+          g1_tag: "AI 配音实战",
+          g1_h: "ElevenLabs 使用与避坑指南",
+          g1_p: "梳理配音额度、音色克隆、商用授权与订阅注意事项，适合刚接触海外配音或准备开通套餐的创作者参考。",
+          read_guide: "阅读完整指南 ↗",
+          g2_tag: "建站实战",
+          g2_h: "新手零成本搭建第一个个人网站",
+          g2_p: "从准备一个简单网页、创建代码仓库，到开启静态托管并绑定域名，拆解上线个人网站的基本步骤。",
+          explore_stack: "查看建站工具栈 ↓",
+          g3_tag: "账号与安全",
+          g3_h: "如何安全注册并维护海外 AI 账号",
+          g3_p: "遵守服务条款和所在地区规则，使用真实且一致的信息，配置恢复邮箱与双重验证，避免购买来路不明的账号。",
+          explore_sec: "查看安全工具 ↓",
+          notice_text: "温馨提示：工具可用性、价格、服务地区和平台规则可能变化。使用前请以服务商官网的最新说明为准；不要共享密码、验证码或购买来源不明的账号。",
+          partner_h: "工具提交与商务合作 / Submit a Tool & Sponsorship",
+          partner_p: "欢迎独立开发者与 AI 团队提交优质效率工具免费收录；如需首页精选置顶、快速审核或横幅展示合作，欢迎直接联系。",
+          partner_btn1: "➕ 提交新工具 / Submit a Tool",
+          partner_btn2: "⭐ 商务与置顶合作 / Sponsorship",
+          copyright_text: "全球 AI 与一人公司实用工具箱. 保留所有权利。",
+          disclosure_html: "<strong>联盟披露声明：</strong>本站部分推荐链接可能包含推广返佣。当您通过这些链接注册或购买时，本站可能获得佣金，但不会增加您的额外费用。感谢您的支持，让本站能够持续更新实用内容。"
+        }
+      };
+
+      const htmlEl = document.documentElement;
+      const directoryContainer = document.getElementById("directoryContainer");
+      const searchInput = document.getElementById("toolSearch");
+      const filterButtons = [...document.querySelectorAll(".filter-btn")];
+      const emptyState = document.getElementById("emptyState");
+      const langToggle = document.getElementById("langToggle");
+      const langLabel = document.getElementById("langLabel");
+      const themeToggle = document.getElementById("themeToggle");
+      const themeLabel = document.getElementById("themeLabel");
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+      const backTop = document.getElementById("backTop");
+
+      let currentLang = "en";
+      let activeFilter = "all";
+
+      function escapeHtml(str) {
+        return String(str).replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
       }
 
-      searchInput.addEventListener('input', filterTools);
-      filterButtons.forEach(button => {
-        button.addEventListener('click', () => {
-          activeFilter = button.dataset.filter;
-          filterButtons.forEach(item => {
-            const selected = item === button;
-            item.classList.toggle('active', selected);
-            item.setAttribute('aria-pressed', String(selected));
+      function renderDirectory() {
+        const lang = currentLang;
+        directoryContainer.innerHTML = CATEGORIES.map(cat => {
+          const cText = cat[lang];
+          const rowsHtml = cat.tools.map(t => {
+            const info = t[lang];
+            const searchBlob = [
+              t.en.name, t.en.type, t.en.desc, ...t.en.tags,
+              t.zh.name, t.zh.type, t.zh.desc, ...t.zh.tags,
+              t.domain
+            ].join(" ").toLowerCase();
+            const tagsHtml = info.tags.map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join("");
+            const faviconUrl = `https://www.google.com/s2/favicons?domain=${encodeURIComponent(t.domain)}&sz=128`;
+            return `
+              <article class="tool-row" data-search="${escapeHtml(searchBlob)}">
+                <div class="logo-wrap">
+                  <img src="${faviconUrl}" alt="${escapeHtml(info.name)} logo" loading="lazy" onerror="this.parentElement.classList.add('is-fallback')">
+                  <span class="logo-fallback">${escapeHtml(t.fallback)}</span>
+                </div>
+                <div class="row-body">
+                  <div class="row-title-line">
+                    <h4 class="row-title">${escapeHtml(info.name)}</h4>
+                    <span class="row-type">${escapeHtml(info.type)}</span>
+                  </div>
+                  <p class="row-desc">${escapeHtml(info.desc)}</p>
+                  <div class="row-meta">
+                    <div class="tags">${tagsHtml}</div>
+                    <a class="row-link" href="${escapeHtml(t.url)}" target="_blank" rel="${escapeHtml(t.rel)}">${escapeHtml(info.cta)}</a>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join("");
+
+          return `
+            <section class="category" id="${escapeHtml(cat.id)}" data-category="${escapeHtml(cat.filter)}">
+              <div class="category-head">
+                <h3>${escapeHtml(cText.title)}</h3>
+                <p>${escapeHtml(cText.desc)}</p>
+              </div>
+              <div class="directory-list">${rowsHtml}</div>
+            </section>
+          `;
+        }).join("");
+
+        filterTools();
+      }
+
+      function applyLanguage(lang) {
+        currentLang = lang === "zh" ? "zh" : "en";
+        const dict = UI_TEXT[currentLang];
+        htmlEl.setAttribute("data-lang", currentLang);
+        htmlEl.setAttribute("lang", currentLang === "zh" ? "zh-CN" : "en");
+
+        document.querySelectorAll("[data-i18n]").forEach(el => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) el.textContent = dict[key];
+        });
+        document.querySelectorAll("[data-i18n-html]").forEach(el => {
+          const key = el.getAttribute("data-i18n-html");
+          if (dict[key]) el.innerHTML = dict[key];
+        });
+        document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+          const key = el.getAttribute("data-i18n-placeholder");
+          if (dict[key]) el.setAttribute("placeholder", dict[key]);
+        });
+
+        langLabel.textContent = currentLang === "zh" ? "EN" : "中文";
+        updateThemeLabel();
+        renderDirectory();
+      }
+
+      function updateThemeLabel() {
+        const isDark = htmlEl.getAttribute("data-theme") === "dark";
+        themeLabel.textContent = currentLang === "zh"
+          ? (isDark ? "浅色" : "深色")
+          : (isDark ? "Light" : "Dark");
+      }
+
+      function applyTheme(theme) {
+        htmlEl.setAttribute("data-theme", theme === "dark" ? "dark" : "light");
+        updateThemeLabel();
+      }
+
+      function filterTools() {
+        const query = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+        document.querySelectorAll(".category").forEach(category => {
+          const catMatches = activeFilter === "all" || category.dataset.category === activeFilter;
+          let catHasVisible = false;
+          category.querySelectorAll(".tool-row").forEach(row => {
+            const textMatches = !query || (row.dataset.search || "").includes(query);
+            const show = catMatches && textMatches;
+            row.hidden = !show;
+            if (show) { visibleCount++; catHasVisible = true; }
+          });
+          category.hidden = !catHasVisible;
+        });
+        emptyState.style.display = visibleCount ? "none" : "block";
+      }
+
+      // 初始化语言（默认英文，支持 ?lang=zh 直达中文）与主题
+      const urlLang = new URLSearchParams(window.location.search).get("lang");
+      applyTheme("light");
+      applyLanguage(urlLang === "zh" ? "zh" : "en");
+
+      langToggle.addEventListener("click", () => {
+        applyLanguage(currentLang === "zh" ? "en" : "zh");
+      });
+
+      themeToggle.addEventListener("click", () => {
+        const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        applyTheme(next);
+      });
+
+      searchInput.addEventListener("input", filterTools);
+      filterButtons.forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeFilter = btn.dataset.filter;
+          filterButtons.forEach(b => {
+            const selected = b === btn;
+            b.classList.toggle("active", selected);
+            b.setAttribute("aria-pressed", String(selected));
           });
           filterTools();
         });
       });
 
-      menuToggle.addEventListener('click', () => {
-        const isOpen = navLinks.classList.toggle('open');
-        menuToggle.setAttribute('aria-expanded', String(isOpen));
-        menuToggle.textContent = isOpen ? '✕ 关闭' : '☰ 菜单';
+      // 右侧精选轮播控制
+      const dots = [...document.querySelectorAll("#showcaseDots button")];
+      const panels = [...document.querySelectorAll(".slide-item")];
+      const showcaseBox = document.getElementById("showcaseBox");
+      let slideIdx = 0;
+      let slidePaused = false;
+
+      function showSlide(i) {
+        slideIdx = i;
+        dots.forEach((d, idx) => d.classList.toggle("active", idx === i));
+        panels.forEach((p, idx) => p.classList.toggle("active", idx === i));
+      }
+      dots.forEach(d => d.addEventListener("click", () => showSlide(Number(d.dataset.slide))));
+      showcaseBox.addEventListener("mouseenter", () => { slidePaused = true; });
+      showcaseBox.addEventListener("mouseleave", () => { slidePaused = false; });
+      setInterval(() => {
+        if (!slidePaused) showSlide((slideIdx + 1) % panels.length);
+      }, 4500);
+
+      // 移动端菜单与返回顶部
+      menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.textContent = isOpen ? "✕" : "☰";
       });
-      navLinks.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-          navLinks.classList.remove('open');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.textContent = '☰ 菜单';
+      navLinks.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.textContent = "☰";
         });
       });
-
-      window.addEventListener('scroll', () => {
-        backTop.classList.toggle('visible', window.scrollY > 450);
+      window.addEventListener("scroll", () => {
+        backTop.classList.toggle("visible", window.scrollY > 450);
       }, { passive: true });
-      backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-      document.getElementById('year').textContent = new Date().getFullYear();
-      filterTools();
+      backTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // 首屏轻量动态流光粒子连线 Canvas
+      const canvas = document.getElementById("hero-canvas");
+      const ctx = canvas.getContext("2d");
+      let w, h, particles = [];
+      const mouse = { x: -999, y: -999 };
+
+      function resizeCanvas() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        w = canvas.width = rect.width;
+        h = canvas.height = rect.height;
+        const count = Math.min(44, Math.floor(w / 26));
+        particles = Array.from({ length: count }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - 0.5) * 0.42,
+          vy: (Math.random() - 0.5) * 0.42,
+          r: Math.random() * 1.7 + 1
+        }));
+      }
+
+      window.addEventListener("resize", resizeCanvas);
+      canvas.parentElement.addEventListener("mousemove", e => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+      });
+      canvas.parentElement.addEventListener("mouseleave", () => {
+        mouse.x = -999;
+        mouse.y = -999;
+      });
+
+      function animateCanvas() {
+        ctx.clearRect(0, 0, w, h);
+        const isDark = htmlEl.getAttribute("data-theme") === "dark";
+        const dotColor = isDark ? "rgba(129, 140, 248, 0.5)" : "rgba(79, 70, 229, 0.32)";
+        const lineRGB = isDark ? "129, 140, 248" : "79, 70, 229";
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0 || p.x > w) p.vx *= -1;
+          if (p.y < 0 || p.y > h) p.vy *= -1;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = dotColor;
+          ctx.fill();
+
+          for (let j = i + 1; j < particles.length; j++) {
+            const p2 = particles[j];
+            const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+            if (dist < 130) {
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(p2.x, p2.y);
+              ctx.strokeStyle = `rgba(${lineRGB}, ${(1 - dist / 130) * 0.16})`;
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+
+          const mDist = Math.hypot(p.x - mouse.x, p.y - mouse.y);
+          if (mDist < 150) {
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.strokeStyle = `rgba(5, 150, 105, ${(1 - mDist / 150) * 0.32})`;
+            ctx.lineWidth = 1.1;
+            ctx.stroke();
+          }
+        }
+        requestAnimationFrame(animateCanvas);
+      }
+
+      resizeCanvas();
+      animateCanvas();
     })();
   </script>
 </body>
