@@ -1261,6 +1261,117 @@
         emptyState.style.display = visibleCount ? "none" : "block";
       }
 
+     // 新增：2026-12 精选新锐 AI 工具（普通直链，获批返佣后再改 rel）
+      CATEGORIES.unshift({
+        id: "new-launches",
+        filter: "new",
+        en: {
+          title: "★ New AI Launches (Dec 2026 Picks)",
+          desc: "Recently launched indie AI tools hand-picked for creators, automation, and affiliate workflows"
+        },
+        zh: {
+          title: "★ 新锐 AI 工具首发收录（2026.12 精选）",
+          desc: "近期上线、适合创作者与一人公司工作流的新锐独立 AI 工具"
+        },
+        tools: [
+          {
+            domain: "sonurastudio.com", fallback: "SR",
+            url: "https://sonurastudio.com", rel: "noopener noreferrer",
+            en: {
+              name: "Sonura",
+              type: "AI Music & DAW · Free Tier",
+              desc: "Browser-based AI music and audio-video workstation with a built-in DAW, free plugins, and lyric video tools. Free $0 (CC0 output); paid plans from $10/mo.",
+              tags: ["AI Audio", "Free + $10/mo"],
+              cta: "Visit Site ↗"
+            },
+            zh: {
+              name: "Sonura",
+              type: "AI 音乐工作站 · 免费可用",
+              desc: "浏览器端一站式 AI 音乐与音视频工作站，内置 DAW 编曲台、免费插件与歌词视频工具。免费版 $0（CC0 协议）；付费版 $10/月起（Starter $10 / Pro $20 / Max $45）。",
+              tags: ["AI 音频", "付费 $10/月起"],
+              cta: "前往官网 ↗"
+            }
+          },
+          {
+            domain: "usearticle.com", fallback: "UA",
+            url: "https://usearticle.com", rel: "noopener noreferrer",
+            en: {
+              name: "UseArticle",
+              type: "AI Affiliate Site Builder · 7-Day Trial",
+              desc: "Paste a product URL to generate Schema-ready affiliate review sites with auto-publishing and n8n API support. Base $29/mo, Unlimited $49/mo, Lifetime BYOK $250.",
+              tags: ["SEO & Affiliate", "$29/mo+"],
+              cta: "Visit Site ↗"
+            },
+            zh: {
+              name: "UseArticle",
+              type: "AI 联盟评测建站 · 7 天试用",
+              desc: "贴入产品链接即可生成带 Schema 结构化数据的联盟评测站，支持自动发稿与 n8n API 对接。Base $29/月、Unlimited $49/月、Lifetime BYOK 买断 $250。",
+              tags: ["SEO 建站", "$29/月起"],
+              cta: "前往官网 ↗"
+            }
+          },
+          {
+            domain: "own.page", fallback: "OP",
+            url: "https://own.page", rel: "noopener noreferrer",
+            en: {
+              name: "own.page",
+              type: "AI Personal Site · MCP Ready",
+              desc: "Turn any social or web link into a clean Bento-style personal homepage and update it from Claude or ChatGPT via MCP. Creator $3/mo (annual), Pro $9/mo annual ($12 monthly). Code PRODUCTHUNT: 30% off first year annual until Dec 20, 2026.",
+              tags: ["MCP Ready", "$3/mo Annual"],
+              cta: "Visit Site ↗"
+            },
+            zh: {
+              name: "own.page",
+              type: "AI 个人主页 · 支持 MCP",
+              desc: "贴入一个社交或网页链接即可生成 Bento 网格风个人主页，并可在 Claude / ChatGPT 中通过 MCP 直接更新。Creator $3/月（仅年付 $36/年），Pro 年付 $9/月（月付 $12）。限时码 PRODUCTHUNT 年付首年 7 折（2026-12-20 截止）。",
+              tags: ["MCP", "$3/月起（年付）"],
+              cta: "前往官网 ↗"
+            }
+          },
+          {
+            domain: "tickabee.com", fallback: "TB",
+            url: "https://tickabee.com", rel: "noopener noreferrer",
+            en: {
+              name: "Tickabee",
+              type: "AI Social Scheduler · Free Plan",
+              desc: "Draft and schedule social posts right inside ChatGPT or Claude via MCP, with no-login client review links. Free plan $0 (3 accounts, 100 posts/mo, excludes X); Creator $19/mo, Team $39/mo, Agency $99/mo (14-day trial).",
+              tags: ["Social Ops", "Free + $19/mo"],
+              cta: "Visit Site ↗"
+            },
+            zh: {
+              name: "Tickabee",
+              type: "对话式社媒排期 · 永久免费版",
+              desc: "直接在 ChatGPT 或 Claude 里起草并排期发布社媒内容，支持 MCP 与免登录客户审核链接。免费版 $0（3 账号、100 条/月、不含 X）；Creator $19/月、Team $39/月、Agency $99/月（14 天免绑卡试用）。",
+              tags: ["社媒运营", "免费版 / $19起"],
+              cta: "前往官网 ↗"
+            }
+          },
+          {
+            domain: "tabifai.com", fallback: "TF",
+            url: "https://tabifai.com", rel: "noopener noreferrer",
+            en: {
+              name: "Tabifai",
+              type: "AI Web Scraper · Automation",
+              desc: "Prompt-to-scraper with self-healing maintenance across 100+ sources, connecting directly to Google Sheets, Make, n8n, and MCP. Free trial $0 (1,000 credits, 30 rows); Pro $49/mo.",
+              tags: ["Automation", "Free Trial"],
+              cta: "Visit Site ↗"
+            },
+            zh: {
+              name: "Tabifai",
+              type: "对话式网页爬虫 · 自动化数据源",
+              desc: "一句话生成并自动维护、自修复网页爬虫，聚合 100+ 数据源，可直连 Google Sheets、Make、n8n 与 MCP。免费试用 $0（1,000 积分、30 行）；Pro $49/月。",
+              tags: ["自动化", "$49/月起"],
+              cta: "前往官网 ↗"
+            }
+          }
+        ]
+      });
+
+      // 同步更新页面上的工具总数显示（48 → 53）
+      UI_TEXT.en.hero_cta_all = "Explore All 53 Tools ↓";
+      UI_TEXT.en.dir_kicker = "TOOLBOX · 18 DOMAINS · 53 CURATED TOOLS";
+      UI_TEXT.zh.hero_cta_all = "浏览全部 53 款工具 ↓";
+      UI_TEXT.zh.dir_kicker = "TOOLBOX · 18 DOMAINS · 53 CURATED TOOLS";
       // 初始化语言（默认英文，支持 ?lang=zh 直达中文）与主题
       const urlLang = new URLSearchParams(window.location.search).get("lang");
       applyTheme("light");
