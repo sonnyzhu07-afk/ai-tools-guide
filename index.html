@@ -1294,7 +1294,7 @@
           },
           {
             domain: "usearticle.com", fallback: "UA",
-            url: "https://usearticle.com", rel: "noopener noreferrer",
+            url: "https://www.usearticle.com/?atp=3Qdnb8", rel: "noopener noreferrer sponsored nofollow",
             en: {
               name: "UseArticle",
               type: "AI Affiliate Site Builder · 7-Day Trial",
@@ -1363,15 +1363,33 @@
               tags: ["自动化", "$49/月起"],
               cta: "前往官网 ↗"
             }
-          }
+          },
+          {
+    domain: "firecrawl.dev", fallback: "FC",
+    url: "https://firecrawl.link/sonny-zhu", rel: "noopener noreferrer sponsored nofollow",
+    en: {
+      name: "Firecrawl",
+      type: "AI Web Scraping & Crawl API · Free Tier",
+      desc: "Open-source Scrape, Map, and Crawl infrastructure that connects AI agents to live web data. Start for free, save 2 months on annual plans, and get 10% off your first purchase.",
+      tags: ["Web Scraping", "Free Tier / 10% Off"],
+      cta: "Visit Site ↗"
+    },
+    zh: {
+      name: "Firecrawl",
+      type: "AI 网页抓取与爬网 API · 免费起步",
+      desc: "开源的 Scrape / Map / Crawl 数据基础设施，为 AI 智能体接入实时网页数据。支持免费起步，年付省 2 个月，新用户首单享 9 折优惠。",
+      tags: ["网页抓取", "免费起步 / 首单 9 折"],
+      cta: "前往官网 ↗"
+    }
+  }
         ]
       });
 
-      // 同步更新页面上的工具总数显示（48 → 53）
-      UI_TEXT.en.hero_cta_all = "Explore All 53 Tools ↓";
-      UI_TEXT.en.dir_kicker = "TOOLBOX · 18 DOMAINS · 53 CURATED TOOLS";
-      UI_TEXT.zh.hero_cta_all = "浏览全部 53 款工具 ↓";
-      UI_TEXT.zh.dir_kicker = "TOOLBOX · 18 DOMAINS · 53 CURATED TOOLS";
+      // 同步更新页面上的工具总数显示（48 → 54）
+      UI_TEXT.en.hero_cta_all = "Explore All 54 Tools ↓";
+      UI_TEXT.en.dir_kicker = "TOOLBOX · 18 DOMAINS · 54 CURATED TOOLS";
+      UI_TEXT.zh.hero_cta_all = "浏览全部 54 款工具 ↓";
+      UI_TEXT.zh.dir_kicker = "TOOLBOX · 18 DOMAINS · 54 CURATED TOOLS";
       // 初始化语言（默认英文，支持 ?lang=zh 直达中文）与主题
       const urlLang = new URLSearchParams(window.location.search).get("lang");
       applyTheme("light");
