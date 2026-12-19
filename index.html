@@ -744,6 +744,12 @@
               en: { name: "Rytr", type: "AI Copywriting", desc: "Lightweight template-rich AI writing assistant for drafting marketing copy, emails, social posts, and outlines fast.", tags: ["Fast Drafts", "Marketing Copy"], cta: "Visit Site ↗" },
               zh: { name: "Rytr", type: "AI 文案写作", desc: "模板丰富、上手轻量的 AI 写作工具，适合快速起草营销短文、邮件、社媒文案与基础草稿。", tags: ["快速起草", "营销文案"], cta: "前往官网 ↗" }
             }
+            ,{
+              domain: "koala.sh", fallback: "KL",
+              url: "https://koala.sh/?via=sonny", rel: "nofollow sponsored noopener noreferrer",
+              en: { name: "Koala AI", type: "AI SEO Writer", desc: "One-click SEO-optimized long-form blog posts and affiliate product roundups powered by live SERP data.", tags: ["SEO Articles", "Affiliate Writing"], cta: "Visit Site ↗" },
+              zh: { name: "Koala AI", type: "AI SEO 长文写作", desc: "结合实时搜索结果（SERP）一键生成高排名 SEO 博客长文与联盟测评榜单，非常适合内容站变现。", tags: ["SEO 长文", "联盟写作"], cta: "前往官网 ↗" }
+            }
           ]
         },
         {
@@ -1390,11 +1396,11 @@
         ]
       });
 
-      // 同步更新页面上的工具总数显示（48 → 54）
-      UI_TEXT.en.hero_cta_all = "Explore All 54 Tools ↓";
-      UI_TEXT.en.dir_kicker = "TOOLBOX · 18 DOMAINS · 54 CURATED TOOLS";
-      UI_TEXT.zh.hero_cta_all = "浏览全部 54 款工具 ↓";
-      UI_TEXT.zh.dir_kicker = "TOOLBOX · 18 DOMAINS · 54 CURATED TOOLS";
+      // 同步更新页面上的工具总数显示（48 → 55）
+      UI_TEXT.en.hero_cta_all = "Explore All 55 Tools ↓";
+      UI_TEXT.en.dir_kicker = "TOOLBOX · 18 DOMAINS · 55 CURATED TOOLS";
+      UI_TEXT.zh.hero_cta_all = "浏览全部 55 款工具 ↓";
+      UI_TEXT.zh.dir_kicker = "TOOLBOX · 18 DOMAINS · 55 CURATED TOOLS";
       // 初始化语言（默认英文，支持 ?lang=zh 直达中文）与主题
       const urlLang = new URLSearchParams(window.location.search).get("lang");
       applyTheme("light");
